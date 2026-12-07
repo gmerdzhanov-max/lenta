@@ -1,5 +1,137 @@
 [
  {
+  "id": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "'You do you' - three ways to stop overspending in December",
+  "snippet": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+  "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
+  "date": "2026-12-07T07:51:33.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Shell sets Q3 dividend at $0.3906 per share",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061",
+  "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg",
+  "date": "2026-12-07T07:46:21.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/uk-house-prices-rise-02-in-november-first-monthly-gain-since-june-lloyds-93CH-5070059",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "U.K. house prices rise 0.2% in November, first monthly gain since June: Lloyds",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/uk-house-prices-rise-02-in-november-first-monthly-gain-since-june-lloyds-93CH-5070059",
+  "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
+  "date": "2026-12-07T07:43:52.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/analyst-ratings/barclays-initiates-extreme-networks-stock-at-equalweight-sets-31-target-93CH-5070058",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Barclays initiates Extreme Networks stock at Equalweight, sets $31 target",
+  "snippet": "",
+  "link": "https://www.investing.com/news/analyst-ratings/barclays-initiates-extreme-networks-stock-at-equalweight-sets-31-target-93CH-5070058",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+  "date": "2026-12-07T07:43:13.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30C5_L.jpg",
+  "date": "2026-12-07T07:42:47.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "US stocks begin 23-hour trading in new era for Wall Street",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50N2_L.jpg",
+  "date": "2026-12-07T07:42:28.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/bytes-technology-names-andrew-kelly-as-new-cfo-93CH-5070051",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Bytes Technology names Andrew Kelly as new CFO",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/bytes-technology-names-andrew-kelly-as-new-cfo-93CH-5070051",
+  "image": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg",
+  "date": "2026-12-07T07:37:19.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB6042_L.jpg",
+  "date": "2026-12-07T07:36:18.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/cvs-group-names-paul-kenward-as-new-ceo-93CH-5070049",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "CVS Group names Paul Kenward as new CEO",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/cvs-group-names-paul-kenward-as-new-ceo-93CH-5070049",
+  "image": "https://content-media.investing.com/news/LYNXMPEDAF0IH_M.jpg",
+  "date": "2026-12-07T07:35:11.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+  "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+  "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+  "date": "2026-12-07T04:25:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+  "topic": "money",
+  "source": "CNBC Markets",
+  "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+  "snippet": "Modern China's first generation of entrepreneurs face a business transition test.",
+  "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+  "image": "",
+  "date": "2026-12-07T00:52:54.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "India wants to be a chip powerhouse. What's standing in its way?",
+  "snippet": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+  "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+  "date": "2026-12-07T00:28:13.000Z",
+  "bg": ""
+ },
+ {
   "id": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
@@ -8,94 +140,6 @@
   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
   "date": "2026-12-07T00:05:38.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/fatpipe-cfo-buys-11377-in-company-stock-93CH-5069801",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Fatpipe CFO buys $11,377 in company stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/fatpipe-cfo-buys-11377-in-company-stock-93CH-5069801",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-  "date": "2026-12-06T23:45:55.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/lb-foster-executive-sells-over-569000-in-common-stock-93CH-5069795",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "L.B. Foster executive sells over $569,000 in common stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/lb-foster-executive-sells-over-569000-in-common-stock-93CH-5069795",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-  "date": "2026-12-06T23:31:08.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50MN_L.jpg",
-  "date": "2026-12-06T23:30:27.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/lb-foster-officer-sells-466517-in-company-stock-93CH-5069788",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "L.B. Foster officer sells $466,517 in company stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/lb-foster-officer-sells-466517-in-company-stock-93CH-5069788",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-  "date": "2026-12-06T23:15:57.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown-5069785",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Revenue at China military firms turns the corner after corruption crackdown",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown-5069785",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50LH_L.jpg",
-  "date": "2026-12-06T23:06:16.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/first-keystone-director-buys-17271-in-company-stock-93CH-5069783",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "First Keystone director buys $17,271 in company stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/first-keystone-director-buys-17271-in-company-stock-93CH-5069783",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-  "date": "2026-12-06T23:00:48.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30J5_L.jpg",
-  "date": "2026-12-06T23:00:22.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/peapackgladstone-ceo-douglas-kennedy-sells-17-in-company-stock-93CH-5069773",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Peapack-Gladstone CEO Douglas Kennedy sells $17 in company stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/peapackgladstone-ceo-douglas-kennedy-sells-17-in-company-stock-93CH-5069773",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
-  "date": "2026-12-06T22:30:51.000Z",
   "bg": ""
  },
  {
@@ -231,17 +275,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Two British men freed after 18 years in Dubai prison",
-  "snippet": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-  "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
-  "date": "2026-12-06T11:04:08.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/education/3-ways-shape-garage-door-light-polished-portraits-905768?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -341,17 +374,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-  "snippet": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-  "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
-  "date": "2026-12-05T01:32:28.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -371,17 +393,6 @@
   "link": "https://petapixel.com/2026/12/04/dampened-demand-and-decreased-production-are-sore-spots-for-the-camera-industry/",
   "image": "https://petapixel.com/assets/uploads/2026/12/camera-produciton-factory-fujifilm.jpg",
   "date": "2026-12-04T20:18:29.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Wall Street to launch all-night share trading",
-  "snippet": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-  "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
-  "date": "2026-12-04T13:26:00.000Z",
   "bg": ""
  },
  {
@@ -481,17 +492,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
   "image": "",
   "date": "2026-12-03T12:15:43.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-  "topic": "money",
-  "source": "CNBC Markets",
-  "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-  "snippet": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-  "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-  "image": "",
-  "date": "2026-12-03T12:00:01.000Z",
   "bg": ""
  },
  {
