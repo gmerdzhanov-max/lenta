@@ -1,112 +1,332 @@
 [
  {
-  "id": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Anthropic shares rise nearly 5% as big lockup expiry looms",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250",
-  "image": "https://content-media.investing.com/news/moved_LYNXNPEMAI141_L.jpg",
-  "date": "2026-12-14T18:49:35.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "BP’s US shale unit sells some natural gas assets to SOCAR",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBC0FW_L.jpg",
-  "date": "2026-12-14T18:48:25.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/century-communities-stock-hits-52week-low-at-4727-93CH-5085753",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Century Communities stock hits 52-week low at $47.27",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/century-communities-stock-hits-52week-low-at-4727-93CH-5085753",
-  "image": "https://content-media.investing.com/news/LYNXMPEM0J0ZC_1200_L.jpg",
-  "date": "2026-12-14T18:47:46.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "U.S. stocks fall as rebound attempt from last week’s slide loses steam",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
-  "image": "https://content-media.investing.com/news/LYNXMPEM521KY_1200_L.jpg",
-  "date": "2026-12-14T18:43:58.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/sec-filings/fossil-group-announces-temporary-suspension-of-trading-under-employee-benefit-plans-93CH-5085752",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Fossil Group announces temporary suspension of trading under employee benefit plans",
-  "snippet": "",
-  "link": "https://www.investing.com/news/sec-filings/fossil-group-announces-temporary-suspension-of-trading-under-employee-benefit-plans-93CH-5085752",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
-  "date": "2026-12-14T18:42:52.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1SS_L.jpg",
-  "date": "2026-12-14T18:42:44.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster-5085746",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
-  "snippet": "",
-  "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster-5085746",
-  "image": "https://content-media.investing.com/news/Cryptocurrencies_800x533_L_1556528029.jpg",
-  "date": "2026-12-14T18:37:26.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027-5085639",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Stellantis plans winter factory cuts to reduce inventory glut",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027-5085639",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1CC_L.jpg",
-  "date": "2026-12-14T18:36:53.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+  "id": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
-  "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-  "snippet": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-  "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
-  "date": "2026-12-14T17:52:09.000Z",
+  "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+  "snippet": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+  "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png",
+  "date": "2026-12-15T15:14:24.000Z",
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/14/asmp-warns-of-slippery-slope-after-congress-gives-trump-control-of-copyright-office/",
+  "id": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5087812",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Why is Meta Platforms stock climbing today?",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5087812",
+  "image": "https://content-media.investing.com/news/LYNXNPEC4Q0CT_M.jpg",
+  "date": "2026-12-15T15:04:30.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/powell-max-announces-1for4-reverse-stock-split-to-meet-nasdaq-rules-93CH-5087811",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Powell Max announces 1-for-4 reverse stock split to meet Nasdaq rules",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/powell-max-announces-1for4-reverse-stock-split-to-meet-nasdaq-rules-93CH-5087811",
+  "image": "https://content-media.investing.com/news/LYNXMPEM4C131_1200_L.jpg",
+  "date": "2026-12-15T15:04:29.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/l3harris-wins-6b-extension-on-army-foreign-military-sales-deal-93CH-5087810",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "L3Harris wins $6B extension on army foreign military sales deal",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/l3harris-wins-6b-extension-on-army-foreign-military-sales-deal-93CH-5087810",
+  "image": "https://content-media.investing.com/news/LYNXMPEM3C1A3_1200_L.jpg",
+  "date": "2026-12-15T15:04:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/marsh--mclennan-to-rename-itself-marsh-inc-on-jan-1-93CH-5087809",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Marsh & McLennan to rename itself Marsh, Inc. on Jan. 1",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/marsh--mclennan-to-rename-itself-marsh-inc-on-jan-1-93CH-5087809",
+  "image": "https://content-media.investing.com/news/LYNXMPEM4L1MC_1200_L.jpg",
+  "date": "2026-12-15T15:04:22.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/webull-stock-hits-52week-low-at-363-usd-93CH-5087808",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Webull stock hits 52-week low at 3.63 USD",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/webull-stock-hits-52week-low-at-363-usd-93CH-5087808",
+  "image": "https://content-media.investing.com/news/LYNXMPEM0J1E6_1200_L.jpg",
+  "date": "2026-12-15T15:04:03.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-climbing-today-93CH-5087806",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Why is Western Digital stock climbing today?",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-climbing-today-93CH-5087806",
+  "image": "https://content-media.investing.com/news/LYNXMPEB0R00Z_M.jpg",
+  "date": "2026-12-15T15:02:19.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Wall Street fades opening momentum as Oracle boost offset by mixed PPI, AI jitters",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+  "image": "https://content-media.investing.com/news/LYNXMPEM4R1OV_1200_L.jpg",
+  "date": "2026-12-15T15:01:19.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/dillards-inc-stock-hits-52week-low-at-44333-usd-93CH-5087805",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Dillards Inc stock hits 52-week low at 443.33 USD",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/dillards-inc-stock-hits-52week-low-at-44333-usd-93CH-5087805",
+  "image": "https://content-media.investing.com/news/LYNXMPEM2T0WR_1200_L.jpg",
+  "date": "2026-12-15T15:01:18.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/nirvana-photographer-tracy-marander-the-bands-unsung-hero-dies/",
   "topic": "photo",
   "source": "PetaPixel",
-  "title": "ASMP Warns of ‘Slippery Slope’ After Congress Gives Trump Control of Copyright Office",
-  "snippet": "Congress has changed who controls the U.S. Copyright Office, marking a deeply concerning shift for photographers and other visual artists. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/asmp-warns-of-slippery-slope-after-congress-gives-trump-control-of-copyright-office/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/copyright-asmp-featured.jpg",
-  "date": "2026-12-14T17:26:01.000Z",
+  "title": "Nirvana’s ‘Unsung Hero’, Photographer Tracy Marander, Dies",
+  "snippet": "Tracy Marander, the photographer who shot the cover of Nirvana's debut album Bleach, has died at the age of 61. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/nirvana-photographer-tracy-marander-the-bands-unsung-hero-dies/",
+  "image": "https://petapixel.com/assets/uploads/2026/11/feature-nirvana-bleach-cover.jpg",
+  "date": "2026-12-15T14:21:06.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Tesla's self-driving system approved for whole of EU",
+  "snippet": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+  "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+  "date": "2026-12-15T14:06:38.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+  "snippet": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+  "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
+  "date": "2026-12-15T13:58:14.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/the-voigtlander-septon-40mm-f-2-for-m-mount-is-under-an-inch-long/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "The Voigtländer Septon 40mm f/2 for M-Mount Is Under an Inch Long",
+  "snippet": "Cosina has announced the Voigtländer Septon 40mm f/2 Aspherical lens for VM mount. The ultra-compact prime measures under an inch long and weighs just over four ounces. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/the-voigtlander-septon-40mm-f-2-for-m-mount-is-under-an-inch-long/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/VM-40_20-web01-ujhsd.jpg",
+  "date": "2026-12-15T13:57:50.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "This is What Cosmic Ray Damage Does to Cameras in Space",
+  "snippet": "Astronaut Don Pettit has taken to social media to share the incredible damage cosmic rays do to a camera while in space. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Cosmic-Ray-Damage-Don-Pettit3.jpg",
+  "date": "2026-12-15T13:47:29.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+  "snippet": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+  "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
+  "date": "2026-12-15T13:46:54.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "UK electric vehicle sales target to be cut by government",
+  "snippet": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+  "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+  "date": "2026-12-15T13:31:51.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+  "snippet": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+  "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
+  "date": "2026-12-15T13:07:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/the-insta360-toast-is-a-6-color-3-7-inch-portable-e-ink-photo-display/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "The Insta360 Toast is a 6-Color 3.7-Inch Portable E-Ink Photo Display",
+  "snippet": "Insta360 has announced the Toast, a 3.7-inch, six-color E-Ink photo display that includes a photo sharing capability and will last up to 195 days between charges. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/the-insta360-toast-is-a-6-color-3-7-inch-portable-e-ink-photo-display/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/The-Insta360-Toast-is-a-6-Color-3.7-Inch-Portable-E-Ink-Photo-Display.jpg",
+  "date": "2026-12-15T13:00:02.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/you-can-see-everything-director-accused-of-stealing-other-filmmakers-footage/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "‘You Can See Everything’ Director Accused of Stealing Other Filmmakers’ Footage",
+  "snippet": "Lance Oppenheim, the director of You Can See Everything, has been accused of stealing other filmmakers' work and using it in a documentary he later sold to The New York Times. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/you-can-see-everything-director-accused-of-stealing-other-filmmakers-footage/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/lance-oppenheim.jpg",
+  "date": "2026-12-15T12:57:16.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/fans-complains-that-the-odyssey-4k-blu-ray-is-too-dark/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Fans Complains That ‘The Odyssey’ 4K Blu-Ray is Too Dark",
+  "snippet": "Christopher Nolan’s The Odyssey has attracted criticism over the picture quality of its 4K Blu-ray release, with some home cinema enthusiasts saying the HDR is too dark. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/fans-complains-that-the-odyssey-4k-blu-ray-is-too-dark/",
+  "image": "https://petapixel.com/assets/uploads/2026/06/the-odyssey.jpg",
+  "date": "2026-12-15T12:56:15.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/gear/can-14-year-old-canon-1d-x-still-keep-wildlife-905947?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Can a 14-Year-Old Canon 1D X Still Keep Up With Wildlife?",
+  "snippet": "Canon's original EOS-1D X is now about 14 years old, and the 70-200mm f/2.8 zoom design that often rode alongside it goes back more than three decades. A lot of that gear still sits in camera bags and on the used market, so how it holds up in the field today is a fair question if you shoot wildlife on a budget or own a shelf full of EF glass. [ Read More ]",
+  "link": "https://fstoppers.com/gear/can-14-year-old-canon-1d-x-still-keep-wildlife-905947?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_45.jpg.webp?itok=VOjvw36Y",
+  "date": "2026-12-15T12:03:02.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/15/giant-spacex-swirl-appears-in-the-skies-above-hawaii/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Giant SpaceX Swirl Appears in the Skies Above Hawaii",
+  "snippet": "Early risers in Hawaii can be forgiven for getting a shock when they looked to the sky and saw an enormous swirling apparition in the sky on Friday morning. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/15/giant-spacex-swirl-appears-in-the-skies-above-hawaii/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Space-X-Swirl-Hawaii.jpg",
+  "date": "2026-12-15T11:57:05.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+  "snippet": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+  "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+  "date": "2026-12-15T08:44:20.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+  "topic": "money",
+  "source": "CNBC Markets",
+  "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+  "snippet": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+  "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+  "image": "",
+  "date": "2026-12-15T03:30:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+  "topic": "money",
+  "source": "CNBC Markets",
+  "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+  "snippet": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+  "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+  "image": "",
+  "date": "2026-12-15T00:06:26.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Will the Nvidia scandal help rival chip makers?",
+  "snippet": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+  "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+  "date": "2026-12-15T00:03:13.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Fujifilm’s New Two-Lens GFX Eterna Kit Delivers Nearly $10,000 In Savings",
+  "snippet": "Fujifilm has announced another new GFX Eterna 55 kit, this time opting to include much more in a single package rather than the pared-down body-only version announced last month. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/gfx-eterna-55-filmmaking-kit.jpg",
+  "date": "2026-12-14T22:30:44.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/historical/photograph-three-children-identified-unknown-gettysburg-soldier-when-his-widow-905352?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "A Photograph of Three Children Identified an Unknown Gettysburg Soldier When His Widow Recognized a Copy",
+  "snippet": "Two boys and a girl sit in a row on a small albumen print that Philadelphia studios copied by the hundreds in the fall of 1863. The older boy wears a checked jacket, the younger one sits on a chair in the middle, and the girl's dress looks like it was cut from the same checked cloth as her brother's jacket. The first copies carried no names, because nobody in Philadelphia knew them. The picture ha",
+  "link": "https://fstoppers.com/historical/photograph-three-children-identified-unknown-gettysburg-soldier-when-his-widow-905352?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/humiston-children-of-the-battlefield-lead.jpg.webp?itok=6TBvZz5P",
+  "date": "2026-12-14T22:03:01.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/gear/doom-now-runs-sony-a6500-and-shutter-button-trigger-905964?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Doom Now Runs on the Sony a6500, and the Shutter Button Is the Trigger",
+  "snippet": "A developer has ported Doom to Sony's a6500, turning the 2016 mirrorless camera's shutter button, control wheel, and touchscreen into game controls. The project, posted to GitHub on Friday, December 11, as open-source code under the GPL-2.0 license, plays the game at about 29 frames per second with sound effects and music. [ Read More ]",
+  "link": "https://fstoppers.com/gear/doom-now-runs-sony-a6500-and-shutter-button-trigger-905964?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/sony-a6500-rear-lead.jpg.webp?itok=VqYgt25I",
+  "date": "2026-12-14T21:07:34.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/news/publicis-ai-assisted-holiday-film-shows-twin-towers-and-one-world-trade-center-905961?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Publicis' AI-Assisted Holiday Film Shows the Twin Towers and One World Trade Center in the Same Skyline",
+  "snippet": "Publicis Groupe's annual holiday film, which the advertising company's team says took just over a week to make with AI-assisted production, includes a shot of the Manhattan skyline with both the original World Trade Center towers and One World Trade Center in it. The shot comes about 30 seconds into the three-minute film, which shows chairman and CEO Arthur Sadoun and chairman emeritus Maurice Lév",
+  "link": "https://fstoppers.com/news/publicis-ai-assisted-holiday-film-shows-twin-towers-and-one-world-trade-center-905961?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/publicis-cozy-wishes-lead.jpg.webp?itok=6_Nko2lx",
+  "date": "2026-12-14T20:07:26.000Z",
   "bg": ""
  },
  {
@@ -121,28 +341,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Lomography Brings Its Swirly Petzval Look to PL-Mount Cinema Cameras",
-  "snippet": "Lomography is expanding its Joseph Petzval lens series into professional cinema production with the new Joseph Petzval 35 T1.7 Bokeh Control Cine Lens. Built for PL-mount and 35mm analog cinema cameras, the lens pairs the distinctive optical character of the original 1840 Petzval design with modern controls that let filmmakers adjust its signature swirling bokeh while rolling. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Lomography-Joseph-Petzval-Lens-35-T1.7-PetaPixel-Cover.jpg",
-  "date": "2026-12-14T17:00:32.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/14/photojournalist-breaks-down-while-giving-evidence-to-the-international-criminal-court/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Photojournalist Breaks Down While Giving Evidence to the International Criminal Court",
-  "snippet": "A photojournalist who covered the drug war carried out by former president of the Philippines Rodrigo Duterte has given evidence at the International Criminal Court (ICC). [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/photojournalist-breaks-down-while-giving-evidence-to-the-international-criminal-court/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Rodrigo-Duterte.jpg",
-  "date": "2026-12-14T16:55:49.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/film/taking-fujifilm-g617-day-dead-procession-905945?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -151,61 +349,6 @@
   "link": "https://fstoppers.com/film/taking-fujifilm-g617-day-dead-procession-905945?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_43.jpg.webp?itok=ej0fDyY0",
   "date": "2026-12-14T16:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/14/this-maker-turns-vintage-cameras-into-one-of-a-kind-lamps/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "This Maker Turns Vintage Cameras Into One-of-a-Kind Lamps",
-  "snippet": "Old cameras that can no longer take photographs are finding a new purpose as handmade table lamps through Afterlight, a creative project that transforms non-functional vintage cameras into one-of-a-kind lighting pieces. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/this-maker-turns-vintage-cameras-into-one-of-a-kind-lamps/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/afterlight-camera-lens-lamps-featured.jpg",
-  "date": "2026-12-14T16:00:33.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Trade wars, real wars and the economics of the G20",
-  "snippet": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-  "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg",
-  "date": "2026-12-14T15:44:55.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/14/uk-court-rejects-gettys-appeal-over-stability-ai-lawsuit/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "UK Court Rejects Getty’s Appeal Over Stability AI Lawsuit",
-  "snippet": "Getty Images lost its appeal against Stability AI in a London court last week, failing to overturn a higher court's ruling from November 2025. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/uk-court-rejects-gettys-appeal-over-stability-ai-lawsuit/",
-  "image": "https://petapixel.com/assets/uploads/2026/10/Getty-Images.jpg",
-  "date": "2026-12-14T15:36:14.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/14/man-is-arrested-for-flying-drone-over-50-times-near-a-new-york-airport/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Man is Arrested for Flying Drone Over 50 Times Near a New York Airport",
-  "snippet": "A man has been arrested for flying his drone more than 50 times over an international airport in upstate New York. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/man-is-arrested-for-flying-drone-over-50-times-near-a-new-york-airport/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/drone-airport.jpg",
-  "date": "2026-12-14T14:59:10.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/14/vivo-x500-pro-max-review-as-much-a-camera-as-a-phone/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Vivo X500 Pro Max Review: As Much a Camera as a Phone",
-  "snippet": "Put the Vivo X500 Pro Max in the hands of someone who’s never heard of the brand, have them take a few photos, and watch their reaction. This isn’t the first time I’ve done that with a Chinese-branded phone, but it reinforces what happens when a fresh pair of eyes sees what I’ve been seeing for years. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/vivo-x500-pro-max-review-as-much-a-camera-as-a-phone/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Vivo-X500-Pro-Max-hero-1600x840.jpg",
-  "date": "2026-12-14T14:58:36.000Z",
   "bg": ""
  },
  {
@@ -231,17 +374,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Jason Momoa and Other Stars Launch Used Camera and Lens Marketplace Paetina",
-  "snippet": "A group of actors, filmmakers, and photographers has launched Paetina, a new high-end marketplace dedicated to buying and selling cameras and lenses. The venture brings together recognizable names from the film industry — including Jason Momoa, Taika Waititi, and Jai Courtney — alongside acclaimed photographers and cinematographers. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/paetina-featured.jpg",
-  "date": "2026-12-14T14:24:19.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/education/photographing-frosted-trees-fog-location-final-edit-905944?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -250,28 +382,6 @@
   "link": "https://fstoppers.com/education/photographing-frosted-trees-fog-location-final-edit-905944?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_42.jpg.webp?itok=QxC2dXRK",
   "date": "2026-12-14T14:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-  "snippet": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-  "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-  "date": "2026-12-14T12:53:07.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-  "snippet": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-  "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
-  "date": "2026-12-14T12:31:22.000Z",
   "bg": ""
  },
  {
@@ -286,83 +396,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Uncertainty is an Exact Science",
-  "snippet": "'Uncertainty and the Quantum Revolution' marks 100 years since Werner Heisenberg’s uncertainty principle was revealed. The post The Daily Heller: Uncertainty is an Exact Science appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/GC-Quantum1.jpg?resize=1000%2C879&quality=89&ssl=1",
-  "date": "2026-12-14T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/education/five-technical-fixes-black-and-white-street-photography-905942?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Five Technical Fixes for Black and White Street Photography",
-  "snippet": "Black and white street photography leans on highlight detail more than almost any other kind of work, and on a digital sensor, a blown highlight is gone for good. Most of the technical problems that wreck a monochrome street frame come down to a few settings and editing choices you can fix before your next walk. [ Read More ]",
-  "link": "https://fstoppers.com/education/five-technical-fixes-black-and-white-street-photography-905942?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_40.jpg.webp?itok=ay0PAA3f",
-  "date": "2026-12-14T10:03:01.000Z",
-  "bg": "Как да използваш скуката при уличната фотография като предимство."
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Anthropic boss says 'we don't know how' AI models work",
-  "snippet": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-  "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-  "date": "2026-12-14T04:45:19.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Should I ask my family to pay towards Christmas dinner?",
-  "snippet": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-  "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
-  "date": "2026-12-14T00:01:45.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/business/adobe-expects-its-creative-cloud-business-stall-fiscal-2027-after-growing-9-905950?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Adobe Expects Its Creative Cloud Business to Stall in Fiscal 2027 After Growing 9%",
-  "snippet": "Adobe expects subscription revenue from Creativity, the part of its business that includes Creative Cloud's flagship apps, to be roughly flat in fiscal 2027 after growing 9% to $11.89 billion in fiscal 2026. The company gave that forecast with its fourth-quarter results on December 9, eight days after Anil Chakravarthy succeeded Shantanu Narayen as CEO, and its interim finance chief said the outlo",
-  "link": "https://fstoppers.com/business/adobe-expects-its-creative-cloud-business-stall-fiscal-2027-after-growing-9-905950?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/adobe-hq-lead.jpg.webp?itok=0Rskkvp7",
-  "date": "2026-12-13T23:20:46.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/business/nicholas-woodman-controls-january-4-vote-would-end-his-run-gopros-ceo-905953?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Nicholas Woodman Controls the January 4 Vote That Would End His Run as GoPro's CEO",
-  "snippet": "GoPro shareholders will vote online on January 4 on the company's sale to Action Acquisition LLC, and if the merger closes, Nicholas Woodman is expected to step down as CEO and leave the board. Woodman controls a majority of GoPro's voting power through the company's 10-vote Class B shares, and the company's directors and executive officers, who together held about 55.6% of the vote on the Novembe",
-  "link": "https://fstoppers.com/business/nicholas-woodman-controls-january-4-vote-would-end-his-run-gopros-ceo-905953?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/gopro-hero13-lead.jpg.webp?itok=OwLccG7F",
-  "date": "2026-12-13T23:18:30.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/historical/robert-ballards-team-found-titanic-1985-after-secret-navy-mission-photograph-two-905355?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Robert Ballard's Team Found Titanic in 1985 After a Secret Navy Mission to Photograph Two Sunken Nuclear Submarines",
-  "snippet": "Around 1 a.m. on September 1, 1985, a riveted steel cylinder lying about 12,500 feet down on the floor of the North Atlantic appeared, in fuzzy black and white, on the video monitors of the research vessel Knorr. It was one of Titanic's boilers, the first piece of the ship anyone had seen in 73 years. The towed camera sled that sent the picture up its cable, Argo, had been built with U.S. Navy mon",
-  "link": "https://fstoppers.com/historical/robert-ballards-team-found-titanic-1985-after-secret-navy-mission-photograph-two-905355?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/ballard-titanic-navy-submarines-lead.jpg.webp?itok=lkZ1mtPX",
-  "date": "2026-12-13T22:03:01.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
   "topic": "money",
   "source": "The Economist",
@@ -371,28 +404,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
   "image": "",
   "date": "2026-12-13T11:27:47.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-  "snippet": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-  "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
-  "date": "2026-12-13T00:27:57.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-  "snippet": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-  "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
-  "date": "2026-12-13T00:03:30.000Z",
   "bg": ""
  },
  {
@@ -429,50 +440,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen",
-  "snippet": "The production designer for I Love Boosters, The Jungle Book, and others shares his creative journey and commitment to building physical worlds in-camera in the modern age of movie-making. The post Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screenshot-2024-10-11-at-20.06.27.jpeg?resize=1000%2C369&quality=89&ssl=1",
-  "date": "2026-12-11T15:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-non-generative-words-that-we-can-treasure/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Non-AI Words That We Can Treasure",
-  "snippet": "'Words We Keep' is on a quest to 'bring back the best of the internet.' The post The Daily Heller: Non-AI Words That We Can Treasure appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-non-generative-words-that-we-can-treasure/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/6.png?resize=1000%2C615&quality=80&ssl=1",
-  "date": "2026-12-11T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/print-awards-3/now-open-for-entries-print-awards-2027/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "Now Open For Entries: PRINT Awards 2027",
-  "snippet": "From a single book cover to a full brand identity, we want to see the work you spent time getting right. Enter at the Early Bird rate through January 20th. The post Now Open For Entries: PRINT Awards 2027 appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/print-awards-3/now-open-for-entries-print-awards-2027/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/CATEGORIES-768x1024-1.png?resize=768%2C1024&quality=80&ssl=1",
-  "date": "2026-12-11T08:29:17.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-  "topic": "money",
-  "source": "CNBC Markets",
-  "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-  "snippet": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-  "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-  "image": "",
-  "date": "2026-12-11T01:35:49.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -481,17 +448,6 @@
   "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
   "image": "",
   "date": "2026-12-10T21:12:47.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box",
-  "snippet": "Ware's latest requires no signature. The post The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/ACME21.cover_-2.jpg?resize=1000%2C752&quality=89&ssl=1",
-  "date": "2026-12-10T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -528,28 +484,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-  "topic": "money",
-  "source": "CNBC Markets",
-  "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-  "snippet": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-  "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-  "image": "",
-  "date": "2026-12-09T22:10:57.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-is-time-to-retire-part-one/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: When Is it Time to Retire?!",
-  "snippet": "Growing old is not easy, and retirement does not make it any easier. The post The Daily Heller: When Is it Time to Retire?! appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-is-time-to-retire-part-one/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2023/05/Screen-Shot-2023-05-09-at-5.38.57-AM.png?resize=506%2C606&quality=80&ssl=1",
-  "date": "2026-12-09T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://digital-photography-school.com/im-a-photographer-not-a-terrorist-how-to-shoot-in-public-with-confidence/",
   "topic": "photo",
   "source": "Digital Photography School",
@@ -569,28 +503,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
   "image": "",
   "date": "2026-12-08T19:02:14.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/what-matters/what-matters/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "What Matters to Teri Brady",
-  "snippet": "Dagger agency president Teri Brady on thirty seconds of casino heroism, My Girl, caviar, and lady peas in this week's iteration of What Matters. The post What Matters to Teri Brady appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/what-matters/what-matters/",
-  "image": "",
-  "date": "2026-12-08T18:44:37.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized",
-  "snippet": "For over 50 years, Glenn Bray has been shining a spotlight on some of the most outrageous, powerful and subversive artists. The post The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/2.-Bookcover.jpg?resize=1000%2C862&quality=89&ssl=1",
-  "date": "2026-12-08T12:00:00.000Z",
   "bg": ""
  },
  {
