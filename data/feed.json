@@ -1,90 +1,167 @@
 [
  {
-  "id": "https://www.investing.com/news/company-news/caredx-inc-stock-hits-52week-high-of-909-usd-93CH-5093238",
+  "id": "https://www.investing.com/news/company-news/biodexa-changes-adr-ratio-in-nasdaq-compliance-move-93CH-5093725",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Caredx Inc stock hits 52-week high of 90.9 USD",
+  "title": "Biodexa changes ADR ratio in Nasdaq compliance move",
   "snippet": "",
-  "link": "https://www.investing.com/news/company-news/caredx-inc-stock-hits-52week-high-of-909-usd-93CH-5093238",
-  "image": "https://content-media.investing.com/news/LYNXMPEM4C131_1200_L.jpg",
-  "date": "2026-12-17T17:44:16.000Z",
+  "link": "https://www.investing.com/news/company-news/biodexa-changes-adr-ratio-in-nasdaq-compliance-move-93CH-5093725",
+  "image": "https://content-media.investing.com/news/LYNXMPEM1P0ZM_1200_L.jpg",
+  "date": "2026-12-17T21:52:30.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
+  "id": "https://www.investing.com/news/sec-filings/ww-grainger-grants-500000-restricted-stock-award-to-interim-cfo-laurie-thomson-93CH-5093724",
   "topic": "money",
   "source": "Investing.com",
-  "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+  "title": "W.W. Grainger grants $500,000 restricted stock award to interim CFO Laurie Thomson",
   "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1TQ_L.jpg",
-  "date": "2026-12-17T17:43:42.000Z",
+  "link": "https://www.investing.com/news/sec-filings/ww-grainger-grants-500000-restricted-stock-award-to-interim-cfo-laurie-thomson-93CH-5093724",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+  "date": "2026-12-17T21:50:42.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "US in early talks to send oil to China for refining, energy secretary says",
+  "snippet": "",
+  "link": "https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
+  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG207_L.jpg",
+  "date": "2026-12-17T21:50:17.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
+  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG0Y9_L.jpg",
+  "date": "2026-12-17T21:50:03.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/analysisban-on-chinese-cars-makes-us-auto-market-envy-of-the-world-5093358",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Analysis-Ban on Chinese cars makes US auto market envy of the world",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/analysisban-on-chinese-cars-makes-us-auto-market-envy-of-the-world-5093358",
+  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG23K_L.jpg",
+  "date": "2026-12-17T21:49:11.000Z",
   "bg": ""
  },
  {
   "id": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
   "topic": "money",
   "source": "Investing.com",
-  "title": "New York City due to pass safety bill regulating Amazon package deliveries",
+  "title": "New York City approves safety bill regulating Amazon package deliveries",
   "snippet": "",
   "link": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
   "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1RA_L.jpg",
-  "date": "2026-12-17T17:43:27.000Z",
+  "date": "2026-12-17T21:48:57.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236",
+  "id": "https://www.investing.com/news/stock-market-news/airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy-5092127",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Four takeaways from Commerce Secretary Lutnick’s testimony on Nvidia",
+  "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1T7_L.jpg",
-  "date": "2026-12-17T17:42:59.000Z",
+  "link": "https://www.investing.com/news/stock-market-news/airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy-5092127",
+  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG12D_L.jpg",
+  "date": "2026-12-17T21:48:45.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/company-news/a10-networks-stock-hits-alltime-high-at-4086-usd-93CH-5093235",
+  "id": "https://www.investing.com/news/sec-filings/amrize-ltd-reduces-share-capital-through-cancellation-of-repurchased-shares-93CH-5093711",
   "topic": "money",
   "source": "Investing.com",
-  "title": "A10 Networks stock hits all-time high at 40.86 USD",
+  "title": "Amrize Ltd reduces share capital through cancellation of repurchased shares",
   "snippet": "",
-  "link": "https://www.investing.com/news/company-news/a10-networks-stock-hits-alltime-high-at-4086-usd-93CH-5093235",
-  "image": "https://content-media.investing.com/news/LYNXMPEM3C1A3_1200_L.jpg",
-  "date": "2026-12-17T17:42:47.000Z",
+  "link": "https://www.investing.com/news/sec-filings/amrize-ltd-reduces-share-capital-through-cancellation-of-repurchased-shares-93CH-5093711",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+  "date": "2026-12-17T21:46:47.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/fcc-chair-says-disney-diversity-probe-continues-despite-court-ruling-5093234",
+  "id": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
   "topic": "money",
-  "source": "Investing.com",
-  "title": "FCC chair says Disney diversity probe continues despite court ruling",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/fcc-chair-says-disney-diversity-probe-continues-despite-court-ruling-5093234",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1V9_L.jpg",
-  "date": "2026-12-17T17:42:44.000Z",
+  "source": "BBC Business",
+  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "snippet": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+  "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+  "date": "2026-12-17T21:20:29.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "ECB raises rates and opens door to further hike as inflation rises",
-  "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
-  "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF2CJ_L.jpg",
-  "date": "2026-12-17T17:37:34.000Z",
+  "id": "https://petapixel.com/2026/12/17/sigma-in-2026-how-does-sigma-keep-doing-this/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Sigma in 2026: How Does Sigma Keep Doing This?",
+  "snippet": "Sigma couldn't quite match its wildly prolific 2025 in terms of output, yet it still delivered an exceptional year. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/17/sigma-in-2026-how-does-sigma-keep-doing-this/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/sigma-recap-2026-featured-1600x840.jpg",
+  "date": "2026-12-17T21:00:42.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795",
+  "id": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
   "topic": "money",
-  "source": "Investing.com",
-  "title": "European shares rise as ECB raises rates and BoE springs hold",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L1PR_1200_L.jpg",
-  "date": "2026-12-17T17:34:10.000Z",
+  "source": "BBC Business",
+  "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+  "snippet": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+  "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+  "date": "2026-12-17T20:47:12.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/17/pgytechs-take-on-the-smartphone-selfie-monitor-is-here-and-costs-45/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "PGYTECH’s Take On the Smartphone Selfie Monitor Is Here and Costs $45",
+  "snippet": "PGYTECH has introduced the MagLive Selfie Monitor, a $45 magnetic display that lets smartphone users frame selfies and videos using their phone's rear camera. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/17/pgytechs-take-on-the-smartphone-selfie-monitor-is-here-and-costs-45/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/PGYTECH-MagLive-Selfie-Monitor-PetaPixel-Cover-1.jpg",
+  "date": "2026-12-17T20:16:29.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "topic": "money",
+  "source": "CNBC Markets",
+  "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+  "snippet": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "image": "",
+  "date": "2026-12-17T19:40:59.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/17/why-dune-part-three-was-shot-on-65mm-film-instead-of-digital/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Why ‘Dune: Part Three’ Was Shot on 65mm Film Instead of Digital",
+  "snippet": "Director Denis Villeneuve's new IMAX epic, Dune: Part Three, opens in theaters on December 18 and was extensively shot on large-format 65mm film. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/17/why-dune-part-three-was-shot-on-65mm-film-instead-of-digital/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/dune-3-panavision-feature-1.jpg",
+  "date": "2026-12-17T18:01:05.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/gear/canon-rf-100-500mm-different-way-photograph-landscapes-905896?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "The Canon RF 100-500mm: A Different Way to Photograph Landscapes",
+  "snippet": "When we think about landscape photography, our minds often go straight to wide angle lenses. They are an important part of most landscape photographers' camera bags, allowing us to capture expansive views, include foreground interest, and show the relationship between different elements within a scene. But what happens when we move in the opposite direction and start working with much longer focal",
+  "link": "https://fstoppers.com/gear/canon-rf-100-500mm-different-way-photograph-landscapes-905896?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/foilhommerum-bay-sunrise--9.jpg.webp?itok=lTp9Z3MF",
+  "date": "2026-12-17T17:03:01.000Z",
   "bg": ""
  },
  {
@@ -110,17 +187,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-  "topic": "money",
-  "source": "CNBC Markets",
-  "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-  "snippet": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-  "image": "",
-  "date": "2026-12-17T16:27:31.000Z",
-  "bg": ""
- },
- {
   "id": "https://petapixel.com/2026/12/17/halide-3-5-brings-new-black-and-white-look-and-major-speed-boosts/",
   "topic": "photo",
   "source": "PetaPixel",
@@ -129,6 +195,17 @@
   "link": "https://petapixel.com/2026/12/17/halide-3-5-brings-new-black-and-white-look-and-major-speed-boosts/",
   "image": "https://petapixel.com/assets/uploads/2026/12/halide-3-5-featured.jpg",
   "date": "2026-12-17T16:11:45.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/education/why-one-portrait-photographer-tells-beginners-buy-zoom-first-906012?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Why One Portrait Photographer Tells Beginners to Buy a Zoom First",
+  "snippet": "Your first camera and lens decide what you can try in your first year of photography, and a wrong guess often means paying for a second kit within months. Sensor size, resolution, and the prime-versus-zoom question each carry a real cost when your budget is tight and you don't yet know what you like to shoot. [ Read More ]",
+  "link": "https://fstoppers.com/education/why-one-portrait-photographer-tells-beginners-buy-zoom-first-906012?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_55.jpg.webp?itok=LPqnY1Li",
+  "date": "2026-12-17T16:03:01.000Z",
   "bg": ""
  },
  {
@@ -275,28 +352,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Insta360 Gives the GO Ultra a Sun-Reactive, Color-Changing Hello Kitty Makeover",
-  "snippet": "Insta360 is bringing Hello Kitty back to its tiny wearable camera with the GO Ultra × Hello Kitty Limited Sunshine Edition Gift Box. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Insta360-GO-Ultra-×-Hello-Kitty-Limited-Sunshine-Edition-Gift-Box-PetaPixel-Cover.jpg",
-  "date": "2026-12-17T12:00:16.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/17/hasselblad-unveils-its-fastest-prime-yet-the-xcd-65mm-f-1-7-e/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Hasselblad Unveils Its Fastest Prime Yet, the XCD 65mm f/1.7 E",
-  "snippet": "Hasselblad has unveiled the XCD 1,7/65E, which it describes as its new flagship standard prime lens. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/17/hasselblad-unveils-its-fastest-prime-yet-the-xcd-65mm-f-1-7-e/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/hasselblad-65-featured.jpg",
-  "date": "2026-12-17T12:00:01.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
   "topic": "brand",
   "source": "Print Magazine",
@@ -316,28 +371,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
   "image": "",
   "date": "2026-12-17T10:26:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/17/nan-goldins-photography-is-being-plastered-on-billboards-across-the-uk/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Nan Goldin’s Photography is Being Plastered on Billboards Across the UK",
-  "snippet": "Nan Goldin, a photographer best known for intensely personal and candid images, is exhibiting her work on billboards across the U.K. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/17/nan-goldins-photography-is-being-plastered-on-billboards-across-the-uk/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Nan-Goldin.jpg",
-  "date": "2026-12-17T10:10:33.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "A company has been hacked and my data has been stolen - what should I do?",
-  "snippet": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-  "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-  "date": "2026-12-17T10:07:16.000Z",
   "bg": ""
  },
  {
@@ -382,17 +415,6 @@
   "link": "https://digital-photography-school.com/16-christmas-photography-tips/",
   "image": "https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2022/12/christmas-photography-tips-1005.jpg?resize=1242%2C1132&ssl=1",
   "date": "2026-12-17T05:01:16.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-  "snippet": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-  "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-  "date": "2026-12-17T00:18:13.000Z",
   "bg": ""
  },
  {
@@ -473,17 +495,6 @@
   "bg": ""
  },
  {
-  "id": "https://fstoppers.com/education/chasing-fog-and-finding-sunrise-leica-sl3-p-905968?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Chasing Fog and Finding a Sunrise With the Leica SL3-P",
-  "snippet": "You set an alarm for 6 a.m. and drive to the coast on a forecast that hints at fog and a burst of sunrise, only to arrive under a flat gray sky. A long-term coastline project sends you back to the same places in whatever weather December allows, so you get a lot of mornings like that. [ Read More ]",
-  "link": "https://fstoppers.com/education/chasing-fog-and-finding-sunrise-leica-sl3-p-905968?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_50.jpg.webp?itok=EZrNThsO",
-  "date": "2026-12-16T14:03:01.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
   "topic": "brand",
   "source": "Print Magazine",
@@ -492,17 +503,6 @@
   "link": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-15-at-6.14.15-PM.png?resize=488%2C595&quality=80&ssl=1",
   "date": "2026-12-16T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/artificial-intelligence/stanford-student-says-ai-model-rebuilt-shredded-photo-and-three-documents-20-906019?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "A Stanford Student Says an AI Model Rebuilt a Shredded Photo and Three Documents in 20 Minutes",
-  "snippet": "A video posted to X on Tuesday shows a printed photo of a dog, a mock Social Security card, a W-9 tax form, and an invoice going through a desk shredder, followed by an animation of an AI model labeled Astra 6.3 piecing them back together. The poster says the model worked from an overhead scan of the shreds and rebuilt all four in 20 minutes, without being told what the documents were or how many ",
-  "link": "https://fstoppers.com/artificial-intelligence/stanford-student-says-ai-model-rebuilt-shredded-photo-and-three-documents-20-906019?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/shredded-dog-photo-reassembled-lead.jpg.webp?itok=yk5gt_lK",
-  "date": "2026-12-16T04:34:08.000Z",
   "bg": ""
  },
  {
