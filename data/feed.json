@@ -1,24 +1,112 @@
 [
  {
-  "id": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+  "id": "https://www.investing.com/news/economy-news/us-intel-links-russias-gru-to-deadly-serbia-factory-blasts--report-5096552",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
+  "title": "U.S. intel links Russia’s GRU to deadly Serbia factory blasts - report",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEK7J02V_L.jpg",
-  "date": "2026-12-19T14:33:35.000Z",
+  "link": "https://www.investing.com/news/economy-news/us-intel-links-russias-gru-to-deadly-serbia-factory-blasts--report-5096552",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM741K3_L.jpg",
+  "date": "2026-12-19T18:44:46.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Iran says two more tankers hit mines in Hormuz, raising risk of clash with U.S.",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+  "image": "https://content-media.investing.com/news/LYNXMPEE7514O_M.jpg",
+  "date": "2026-12-19T18:25:04.000Z",
   "bg": ""
  },
  {
   "id": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
   "topic": "money",
   "source": "Investing.com",
-  "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+  "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
   "snippet": "",
   "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
   "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBI08J_L.jpg",
-  "date": "2026-12-19T14:24:24.000Z",
+  "date": "2026-12-19T18:06:24.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Why BCA says we are seeing the end of the real asset bull market",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+  "image": "https://content-media.investing.com/news/LYNXMPEM4B13B_1200_L.jpg",
+  "date": "2026-12-19T17:21:20.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+  "image": "https://content-media.investing.com/news/LYNXMPEB4E0TV_M.jpg",
+  "date": "2026-12-19T17:01:49.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
+  "snippet": "",
+  "link": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+  "date": "2026-12-19T16:30:53.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/insider-trading-news/viavi-solutions-evp-sells-104061-in-company-stock-93CH-5096530",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Viavi Solutions EVP sells $104,061 in company stock",
+  "snippet": "",
+  "link": "https://www.investing.com/news/insider-trading-news/viavi-solutions-evp-sells-104061-in-company-stock-93CH-5096530",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
+  "date": "2026-12-19T16:16:03.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Andy Burnham pushes to replace House of Lords with senate",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM6J17K_1200_L.jpg",
+  "date": "2026-12-19T16:10:24.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/documentary/roger-deakins-photographer-behind-cinematographer-905782?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Roger Deakins: The Photographer Behind the Cinematographer",
+  "snippet": "In the world of cinematography, Roger Deakins is considered one of the greatest. With 16 Academy Award nominations and two wins, Deakins helped define visual language with films like The Shawshank Redemption , No Country for Old Men , 1917 , and Blade Runner 2049 . But behind these remarkable achievements in cinema is a philosophy based on something much simpler: still photography. [ Read More ]",
+  "link": "https://fstoppers.com/documentary/roger-deakins-photographer-behind-cinematographer-905782?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/r-deakins.jpg.webp?itok=zcmdy4LW",
+  "date": "2026-12-19T15:03:01.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
+  "snippet": "This one is going to require some context. Recently, we took a solid first look at the Fujifilm X-T6, and I found its autofocus performance noticeably improved over previous Fujifilm bodies. Judging focusing effectiveness comes down to evaluating multiple tests and trying the camera in different scenarios, but hard-won experience also plays a part. When I used the Fujifilm X-T6, it just felt bette",
+  "link": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/We-Retested-the-Fujifilm-X-T6-Autofocus-Performance-with-Boost-Mode-On-and-Off-1600x840.jpg",
+  "date": "2026-12-19T15:00:50.000Z",
   "bg": ""
  },
  {
@@ -30,72 +118,6 @@
   "link": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
   "image": "https://petapixel.com/assets/uploads/2026/12/rutherford-plates-astronomy-columbia-featured.jpg",
   "date": "2026-12-19T13:30:04.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/destination-xl-director-elaine-rubin-sells-220-in-stock-93CH-5096487",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Destination XL director Elaine Rubin sells $220 in stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/destination-xl-director-elaine-rubin-sells-220-in-stock-93CH-5096487",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg",
-  "date": "2026-12-19T13:16:21.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-coo-sells-106053-in-company-stock-93CH-5096486",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Crescent Biopharma COO sells $106,053 in company stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-coo-sells-106053-in-company-stock-93CH-5096486",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
-  "date": "2026-12-19T13:16:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-ceo-sells-219207-in-shares-for-taxes-93CH-5096485",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Crescent Biopharma CEO sells $219,207 in shares for taxes",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-ceo-sells-219207-in-shares-for-taxes-93CH-5096485",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
-  "date": "2026-12-19T13:15:59.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/travel--leisure-director-george-herrera-sells-107401-in-stock-93CH-5096484",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Travel & Leisure director George Herrera sells $107,401 in stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/travel--leisure-director-george-herrera-sells-107401-in-stock-93CH-5096484",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-  "date": "2026-12-19T13:15:50.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Grace Meng reports Alphabet stock purchases in custody accounts",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480",
-  "image": "https://content-media.investing.com/news/LYNXNPEB7B00X_M.jpg",
-  "date": "2026-12-19T13:06:36.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-f-kasel-sells-187828-in-company-stock-93CH-5096471",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "L.B. Foster CEO John F. Kasel sells $187,828 in company stock",
-  "snippet": "",
-  "link": "https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-f-kasel-sells-187828-in-company-stock-93CH-5096471",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-  "date": "2026-12-19T12:45:53.000Z",
   "bg": ""
  },
  {
@@ -253,17 +275,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/18/petapixels-bold-camera-predictions-for-2027/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "PetaPixel’s Bold Camera Predictions for 2027",
-  "snippet": "For the sixth year in a row, PetaPixel has gathered its team together to gaze into the future and see the facts, the truths, that will come to pass in the camera industry in 2027. As always, we are prepared to be very wrong. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/18/petapixels-bold-camera-predictions-for-2027/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/PetaPixels-Bold-Camera-Predictions-for-2027-1600x840.jpg",
-  "date": "2026-12-18T18:00:29.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -308,17 +319,6 @@
   "bg": ""
  },
  {
-  "id": "https://fstoppers.com/education/photoshops-remove-tool-can-get-your-real-photos-labeled-ai-906024?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Photoshop's Remove Tool Can Get Your Real Photos Labeled as AI",
-  "snippet": "Photoshop's Remove tool can quietly tag a photo as AI-edited, and Instagram and Facebook will then label anything built from that file as AI content. If you clean up stray cords, clutter, or a client's leftover decor before delivery, that label can land on images that are every bit as real as what came out of your camera. [ Read More ]",
-  "link": "https://fstoppers.com/education/photoshops-remove-tool-can-get-your-real-photos-labeled-ai-906024?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_56.jpg.webp?itok=Wi2a8i4g",
-  "date": "2026-12-18T14:03:02.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
@@ -327,17 +327,6 @@
   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
   "date": "2026-12-18T12:20:42.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Not Nothing to Speak Of",
-  "snippet": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-17-at-2.46.28-PM.png?resize=1000%2C495&quality=80&ssl=1",
-  "date": "2026-12-18T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -418,17 +407,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "Who is the Future Adobe User?",
-  "snippet": "At Adobe MAX, Resh Sidhu and Deepa Subramaniam reflected on how AI is changing who gets to shape a creative project and what the future holds for the next adobe user. The post Who is the Future Adobe User? appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Resh-Sidhu_Headshot.png?resize=682%2C1024&quality=80&ssl=1",
-  "date": "2026-12-17T16:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -448,17 +426,6 @@
   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
   "image": "",
   "date": "2026-12-17T13:51:23.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: The Milton Glaser Show …",
-  "snippet": "Glaser's career had a huge influence on Eastern Europe. The post The Daily Heller: The Milton Glaser Show … appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/012.jpg?resize=1000%2C666&quality=89&ssl=1",
-  "date": "2026-12-17T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -517,17 +484,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Comics With and Without Malice Toward All",
-  "snippet": "Drew Friedman on his 'Misanthropic Funnies.' The post The Daily Heller: Comics With and Without Malice Toward All appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-15-at-6.14.15-PM.png?resize=488%2C595&quality=80&ssl=1",
-  "date": "2026-12-16T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
   "topic": "money",
   "source": "The Economist",
@@ -539,39 +495,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: The Evil Genius of Caricature is a Law Unto Himself",
-  "snippet": "'Law and Disorder' is a tome for its times. The post The Daily Heller: The Evil Genius of Caricature is a Law Unto Himself appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-14-at-3.35.39-PM.png?resize=1000%2C484&quality=80&ssl=1",
-  "date": "2026-12-15T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "PRINT Book Club Recap: Seymour Chwast",
-  "snippet": "In the latest PRINT Book Club, Seymour Chwast, cofounder of Push Pin Studios, discussed how a shy kid from Coney Island transformed into a lifelong designer who is still publishing at 95 years old, after seven decades of creative work. The post PRINT Book Club Recap: Seymour Chwast appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast/",
-  "image": "",
-  "date": "2026-12-14T20:00:59.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Uncertainty is an Exact Science",
-  "snippet": "'Uncertainty and the Quantum Revolution' marks 100 years since Werner Heisenberg’s uncertainty principle was revealed. The post The Daily Heller: Uncertainty is an Exact Science appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/GC-Quantum1.jpg?resize=1000%2C879&quality=89&ssl=1",
-  "date": "2026-12-14T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
   "topic": "money",
   "source": "The Economist",
@@ -580,17 +503,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
   "image": "",
   "date": "2026-12-13T11:27:47.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen",
-  "snippet": "The production designer for I Love Boosters, The Jungle Book, and others shares his creative journey and commitment to building physical worlds in-camera in the modern age of movie-making. The post Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screenshot-2024-10-11-at-20.06.27.jpeg?resize=1000%2C369&quality=89&ssl=1",
-  "date": "2026-12-11T15:00:00.000Z",
   "bg": ""
  },
  {
