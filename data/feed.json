@@ -1,90 +1,233 @@
 [
  {
-  "id": "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468",
+  "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
   "topic": "money",
-  "source": "Investing.com",
-  "title": "HKMA orders banks to review cybersecurity defenses after attacks - report",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468",
-  "image": "https://content-media.investing.com/news/LYNXMPEB1903V_M.jpg",
-  "date": "2026-12-21T05:24:33.000Z",
+  "source": "BBC Business",
+  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+  "date": "2026-12-21T14:53:39.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+  "id": "https://www.investing.com/news/company-news/nuran-wireless-launches-warrant-exchange-to-cut-dilution-93CH-5098492",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
+  "title": "NuRAN Wireless launches warrant exchange to cut dilution",
   "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK01C_L.jpg",
-  "date": "2026-12-21T05:24:17.000Z",
+  "link": "https://www.investing.com/news/company-news/nuran-wireless-launches-warrant-exchange-to-cut-dilution-93CH-5098492",
+  "image": "https://content-media.investing.com/news/LYNXMPEM4J18N_1200_L.jpg",
+  "date": "2026-12-21T14:44:34.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/economy-news/japan-targets-over-150-trillion-yen-in-combined-budget-proposals-tbs-reports-5097467",
+  "id": "https://www.investing.com/news/company-news/karman-space--defense-secures-950m-in-longterm-agreements-93CH-5098490",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Japan targets over 150 trillion yen in combined budget proposals, TBS reports",
+  "title": "Karman Space & Defense secures $950M in long-term agreements",
   "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/japan-targets-over-150-trillion-yen-in-combined-budget-proposals-tbs-reports-5097467",
-  "image": "https://content-media.investing.com/news/LYNXMPEB3Q0FZ_M.jpg",
-  "date": "2026-12-21T05:24:13.000Z",
+  "link": "https://www.investing.com/news/company-news/karman-space--defense-secures-950m-in-longterm-agreements-93CH-5098490",
+  "image": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg",
+  "date": "2026-12-21T14:44:33.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/why-is-adani-enterprises-stock-sliding-today-93CH-5097466",
+  "id": "https://www.investing.com/news/company-news/imax-posts-88m-weekend-on-dune-part-three-avengers-openings-93CH-5098488",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Why is Adani Enterprises stock sliding today?",
+  "title": "IMAX posts $88M weekend on Dune: Part Three, Avengers openings",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/why-is-adani-enterprises-stock-sliding-today-93CH-5097466",
-  "image": "https://content-media.investing.com/news/AdaniEnterprises_800x533_L_1623697908.jpg",
-  "date": "2026-12-21T05:23:54.000Z",
+  "link": "https://www.investing.com/news/company-news/imax-posts-88m-weekend-on-dune-part-three-avengers-openings-93CH-5098488",
+  "image": "https://content-media.investing.com/news/LYNXMPEM1B112_1200_L.jpg",
+  "date": "2026-12-21T14:44:30.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/why-is-dr-reddys-laboratories-stock-sliding-today-93CH-5097465",
+  "id": "https://www.investing.com/news/company-news/sol-strategies-sells-70000-sol-closes-atm-to-repay-debt-93CH-5098489",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Why is Dr Reddy’s Laboratories stock sliding today?",
+  "title": "SOL Strategies sells 70,000 SOL, closes ATM to repay debt",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/why-is-dr-reddys-laboratories-stock-sliding-today-93CH-5097465",
-  "image": "https://content-media.investing.com/news/LYNXNPEC0L0PD_M.jpg",
-  "date": "2026-12-21T05:20:24.000Z",
+  "link": "https://www.investing.com/news/company-news/sol-strategies-sells-70000-sol-closes-atm-to-repay-debt-93CH-5098489",
+  "image": "https://content-media.investing.com/news/LYNXMPEM3D0VW_1200_L.jpg",
+  "date": "2026-12-21T14:44:30.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460",
+  "id": "https://www.investing.com/news/company-news/faraday-future-unit-gets-nasdaq-notice-plans-ces-2027-launches-93CH-5098487",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Analysis-Another record wave of borrowing could shake global markets in 2027",
+  "title": "Faraday Future unit gets Nasdaq notice, plans CES 2027 launches",
   "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK098_L.jpg",
-  "date": "2026-12-21T05:18:22.000Z",
+  "link": "https://www.investing.com/news/company-news/faraday-future-unit-gets-nasdaq-notice-plans-ces-2027-launches-93CH-5098487",
+  "image": "https://content-media.investing.com/news/LYNXMPEM350U8_1200_L.jpg",
+  "date": "2026-12-21T14:44:29.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+  "id": "https://www.investing.com/news/company-news/jaguar-health-closes-2m-private-placement-at-premium-price-93CH-5098486",
   "topic": "money",
   "source": "Investing.com",
-  "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+  "title": "Jaguar Health closes $2M private placement at premium price",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK00N_L.jpg",
-  "date": "2026-12-21T05:12:15.000Z",
+  "link": "https://www.investing.com/news/company-news/jaguar-health-closes-2m-private-placement-at-premium-price-93CH-5098486",
+  "image": "https://content-media.investing.com/news/LYNXMPEM1H1CM_1200_L.jpg",
+  "date": "2026-12-21T14:44:28.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
+  "id": "https://www.investing.com/news/company-news/bahia-metals-closes-c127m-private-placement-with-brazilian-firm-93CH-5098485",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
+  "title": "Bahia Metals closes C$1.27M private placement with Brazilian firm",
   "snippet": "",
-  "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
-  "image": "https://content-media.investing.com/news/LYNXMPEM5E0UA_1200_L.jpg",
-  "date": "2026-12-21T05:04:33.000Z",
+  "link": "https://www.investing.com/news/company-news/bahia-metals-closes-c127m-private-placement-with-brazilian-firm-93CH-5098485",
+  "image": "https://content-media.investing.com/news/LYNXMPEM3J15O_1200_L.jpg",
+  "date": "2026-12-21T14:44:27.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/gladstone-investment-sells-mason-west-to-stonebridge-partners-93CH-5098482",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Gladstone Investment sells Mason West to Stonebridge Partners",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/gladstone-investment-sells-mason-west-to-stonebridge-partners-93CH-5098482",
+  "image": "https://content-media.investing.com/news/LYNXMPEM3F142_1200_L.jpg",
+  "date": "2026-12-21T14:44:25.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "China threatens measures against US laws to restrict AI chip exports",
+  "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+  "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+  "date": "2026-12-21T14:30:59.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/photographer-sebastian-dsouza-whose-images-helped-convict-2008-mumbai-terrorist-dies/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Photographer Sebastian D’Souza Whose Images Helped Convict 2008 Mumbai Terrorist Dies",
+  "snippet": "Sebastian D’Souza, the photojournalist whose images helped identify the gunman behind the 2008 Mumbai terror attacks in India, has died. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/photographer-sebastian-dsouza-whose-images-helped-convict-2008-mumbai-terrorist-dies/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/sebastian-dsouza.jpg",
+  "date": "2026-12-21T14:20:27.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Adobe Camera Raw 19.1 Arrives With Analog Film Conversion and Simulated Lighting Masks",
+  "snippet": "Adobe has released Camera Raw (ACR) 19.1, adding tools for converting scanned film negatives, shaping light with new masking options, and reducing reflections in eyeglasses. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Adobe-Update-Dec-21-PetaPixel-Cover.jpg",
+  "date": "2026-12-21T13:58:37.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Fujifilm Teams Up With BTS on a Special-Edition instax Square 2 Camera",
+  "snippet": "Fujifilm has announced a special-edition instax Square 2 instant camera created in collaboration with South Korean pop superstars BTS. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/bts-instax-sq2-featured.jpg",
+  "date": "2026-12-21T13:49:29.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+  "topic": "money",
+  "source": "The Economist",
+  "title": "How private credit toughed out its annus horribilis",
+  "snippet": "Rising defaults threaten a sequel",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+  "image": "",
+  "date": "2026-12-21T13:45:56.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/mrbeast-set-a-world-record-for-most-cameras-filming-simultaneously-and-needed-adobes-help-to-edit-the-footage/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "MrBeast Set a World Record For Most Cameras Filming Simultaneously and Needed Adobe’s Help to Edit the Footage",
+  "snippet": "MrBeast says he needed Adobe's help with multicam editing on Premiere Pro after he broke the record for filming with the most cameras simultaneously for his reality TV show, Beast Games. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/mrbeast-set-a-world-record-for-most-cameras-filming-simultaneously-and-needed-adobes-help-to-edit-the-footage/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/MrBeast.jpg",
+  "date": "2026-12-21T13:41:07.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/how-einsteins-incredible-universe-brings-astrophotography-to-imax/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "How ‘Einstein’s Incredible Universe’ Brings Astrophotography to IMAX",
+  "snippet": "Space has captivated humans for generations, thanks in large part to its immense, often inconceivable scale. Now space is coming to IMAX with the new film Einstein's Incredible Universe. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/how-einsteins-incredible-universe-brings-astrophotography-to-imax/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/einsteins-universe-doc-4.jpg",
+  "date": "2026-12-21T12:54:34.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "PRINT Awards Celebrates Great Design",
+  "snippet": "Take inspiration from past PRINT Awards winners whose original thinking, exceptional craftsmanship, and creative execution set their work apart. Could your project be next? The post PRINT Awards Celebrates Great Design appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/260910_TOOL_ROLL_Front-1500.jpg?resize=1000%2C689&quality=89&ssl=1",
+  "date": "2026-12-21T12:30:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/researchers-measure-how-people-react-to-different-war-photographs/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Researchers Measure How People React to Different War Photographs",
+  "snippet": "War photography is one of the most powerful forms of visual journalism, but not all images of conflict affect viewers in the same way. A new study has investigated which types of war photographs provoke the strongest emotional and physiological responses. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/researchers-measure-how-people-react-to-different-war-photographs/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Ukraine-War-Damage.jpg",
+  "date": "2026-12-21T12:07:50.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside",
+  "snippet": "Preserving an American icon. The post The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
+  "date": "2026-12-21T12:00:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "South East Water shareholders exploring possible sale",
+  "snippet": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+  "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
+  "date": "2026-12-21T10:50:14.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Controversial park homes fee could be scrapped",
+  "snippet": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+  "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
+  "date": "2026-12-21T05:59:06.000Z",
   "bg": ""
  },
  {
@@ -94,7 +237,7 @@
   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
   "snippet": "From keeping labels intact to avoiding online scammers, experts share their tips.",
   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
   "date": "2026-12-21T00:43:14.000Z",
   "bg": ""
  },
@@ -168,7 +311,7 @@
   "id": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
   "topic": "photo",
   "source": "PetaPixel",
-  "title": "We Built a Six-Camera 3D Christmas Photo Booth for Dogs",
+  "title": "Building a Six-Camera 3D Christmas Photo Booth for Dogs",
   "snippet": "Six cameras, nine dogs, and a little digital snow: that's how GravityB 3D Studio in Calgary brought a Christmas dog photo booth into three dimensions. [ Read More ]",
   "link": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
   "image": "https://petapixel.com/assets/uploads/2026/12/eric-pare-christmas-dogs-header.jpg",
@@ -209,17 +352,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
-  "snippet": "NASA's flagship X-ray observatory, Chandra, has found some Christmas spirit out there in space. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/chandra-christmas-images-featured.jpg",
-  "date": "2026-12-20T13:00:49.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/gear/why-canon-rf-100-300mm-f28-spent-most-its-time-140-420mm-f4-906064?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -239,17 +371,6 @@
   "link": "https://fstoppers.com/education/7-shutter-speeds-start-walking-subjects-long-exposures-906063?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_64.jpg.webp?itok=3d7Kooq1",
   "date": "2026-12-20T10:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Iran bans sale of GTA 6 over violence and nudity",
-  "snippet": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-  "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-  "date": "2026-12-20T09:37:08.000Z",
   "bg": ""
  },
  {
@@ -275,39 +396,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
-  "snippet": "This one is going to require some context. Recently, we took a solid first look at the Fujifilm X-T6, and I found its autofocus performance noticeably improved over previous Fujifilm bodies. Judging focusing effectiveness comes down to evaluating multiple tests and trying the camera in different scenarios, but hard-won experience also plays a part. When I used the Fujifilm X-T6, it just felt bette",
-  "link": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/We-Retested-the-Fujifilm-X-T6-Autofocus-Performance-with-Boost-Mode-On-and-Off-1600x840.jpg",
-  "date": "2026-12-19T15:00:50.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection",
-  "snippet": "Anaelle Nadia Roc, a second-year PhD student in the department of astronomy at Columbia University in New York City, has spent the past three years helping to digitize the astrophotography collection of Lewis Morris Rutherfurd (1816–1892), a lawyer-turned-astronomer. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/rutherford-plates-astronomy-columbia-featured.jpg",
-  "date": "2026-12-19T13:30:04.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/19/photographer-spends-five-years-with-the-disappearing-fisherman-of-sicily/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Photographer Spends Five Years With The ‘Disappearing’ Fisherman of Sicily",
-  "snippet": "A photographer spent more than five years documenting fishermen in Sicily, Italy, whose traditional way of life is at risk of disappearing. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/19/photographer-spends-five-years-with-the-disappearing-fisherman-of-sicily/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/photographer-fisherman-featurew.jpg",
-  "date": "2026-12-19T12:00:48.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -319,17 +407,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
-  "snippet": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/pristine-stars-featured.jpg",
-  "date": "2026-12-18T23:00:02.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -338,17 +415,6 @@
   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
   "image": "",
   "date": "2026-12-18T22:43:03.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds",
-  "snippet": "SmallRig has introduced a $40 2-in-1 Camera Quick Release Shoulder Strap that converts between shoulder and wrist carry and offers one-handed length adjustment. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/SmallRig-2n1-Camera-Strap-PetaPixel-Cover.jpg",
-  "date": "2026-12-18T21:30:52.000Z",
   "bg": ""
  },
  {
@@ -374,17 +440,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-  "snippet": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-  "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-  "date": "2026-12-18T12:20:42.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
   "topic": "brand",
   "source": "Print Magazine",
@@ -393,28 +448,6 @@
   "link": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-17-at-2.46.28-PM.png?resize=1000%2C495&quality=80&ssl=1",
   "date": "2026-12-18T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-  "snippet": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-  "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-  "date": "2026-12-18T10:28:56.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Amazon versus Walmart – the race for faster delivery",
-  "snippet": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-  "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-  "date": "2026-12-18T00:02:50.000Z",
   "bg": ""
  },
  {
@@ -572,17 +605,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Uncertainty is an Exact Science",
-  "snippet": "'Uncertainty and the Quantum Revolution' marks 100 years since Werner Heisenberg’s uncertainty principle was revealed. The post The Daily Heller: Uncertainty is an Exact Science appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/GC-Quantum1.jpg?resize=1000%2C879&quality=89&ssl=1",
-  "date": "2026-12-14T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
   "topic": "money",
   "source": "The Economist",
@@ -594,17 +616,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen",
-  "snippet": "The production designer for I Love Boosters, The Jungle Book, and others shares his creative journey and commitment to building physical worlds in-camera in the modern age of movie-making. The post Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screenshot-2024-10-11-at-20.06.27.jpeg?resize=1000%2C369&quality=89&ssl=1",
-  "date": "2026-12-11T15:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
   "topic": "money",
   "source": "The Economist",
@@ -613,17 +624,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
   "image": "",
   "date": "2026-12-10T10:10:45.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-  "topic": "money",
-  "source": "The Economist",
-  "title": "A research-fraud scandal rattles economics",
-  "snippet": "It suggests economists are too often blinded by their love of natural experiments",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-  "image": "",
-  "date": "2026-12-10T10:10:30.000Z",
   "bg": ""
  },
  {
