@@ -1,5 +1,280 @@
 [
  {
+  "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "snippet": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+  "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+  "date": "2026-12-21T22:31:20.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/bank-of-japans-ratehike-push-faces-political-test-in-2027-5099032",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Bank of Japan’s rate-hike push faces political test in 2027",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/bank-of-japans-ratehike-push-faces-political-test-in-2027-5099032",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1RD_L.jpg",
+  "date": "2026-12-21T22:24:22.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/sec-filings/green-dot-shareholders-elect-directors-and-approve-proposals-at-annual-meeting-93CH-5099067",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Green Dot shareholders elect directors and approve proposals at annual meeting",
+  "snippet": "",
+  "link": "https://www.investing.com/news/sec-filings/green-dot-shareholders-elect-directors-and-approve-proposals-at-annual-meeting-93CH-5099067",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
+  "date": "2026-12-21T22:23:26.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/mineral-road-closes-final-placement-tranche-raises-312m-total-93CH-5099060",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Mineral Road closes final placement tranche, raises $3.12M total",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/mineral-road-closes-final-placement-tranche-raises-312m-total-93CH-5099060",
+  "image": "https://content-media.investing.com/news/LYNXMPEM3917D_1200_L.jpg",
+  "date": "2026-12-21T22:20:30.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment",
+  "snippet": "",
+  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEI850WX_L.jpg",
+  "date": "2026-12-21T22:20:14.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-5099046",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-5099046",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1RT_L.jpg",
+  "date": "2026-12-21T22:18:20.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/sec-filings/capital-city-bank-group-grants-cfo-100000-longterm-incentive-award-93CH-5099055",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Capital City Bank Group grants CFO $100,000 long-term incentive award",
+  "snippet": "",
+  "link": "https://www.investing.com/news/sec-filings/capital-city-bank-group-grants-cfo-100000-longterm-incentive-award-93CH-5099055",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+  "date": "2026-12-21T22:17:29.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Anthropic shares fall on Nasdaq 100 debut as ’DeClaude’ calls spread",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+  "image": "https://content-media.investing.com/news/moved_LYNXNPEMAI2JW_L.jpg",
+  "date": "2026-12-21T22:14:35.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/sec-filings/community-financial-system-extends-ceo-contract-amends-executive-severance-plan-and-authorizes-new-stock-repurchase-program-93CH-5099048",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Community Financial System extends CEO contract, amends executive severance plan, and authorizes new stock repurchase program",
+  "snippet": "",
+  "link": "https://www.investing.com/news/sec-filings/community-financial-system-extends-ceo-contract-amends-executive-severance-plan-and-authorizes-new-stock-repurchase-program-93CH-5099048",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
+  "date": "2026-12-21T22:12:55.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+  "topic": "money",
+  "source": "CNBC Markets",
+  "title": "Christmas tree indicator points to cautious consumer spending",
+  "snippet": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+  "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+  "image": "",
+  "date": "2026-12-21T21:47:30.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+  "topic": "money",
+  "source": "CNBC Markets",
+  "title": "Capital One to buy Cars.com for about $993 million",
+  "snippet": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+  "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+  "image": "",
+  "date": "2026-12-21T21:05:55.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+  "snippet": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+  "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+  "date": "2026-12-21T20:46:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/the-new-york-times-lifts-its-photoshop-ban/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "The New York Times Lifts Its Photoshop Ban",
+  "snippet": "Last week, Adobe added a way for Photoshop and Lightroom users to disable all editing tools that rely on generative AI. Following the update, The New York Times told its contributors they can now use the latest version of Photoshop for their work. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/the-new-york-times-lifts-its-photoshop-ban/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/nyt-ps-header.jpg",
+  "date": "2026-12-21T19:41:48.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/canons-rf-600mm-f-11-and-800mm-f-11-lenses-arent-discontinued-in-the-us/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Canon’s RF 600mm f/11 and 800mm f/11 Lenses Aren’t Discontinued in the US",
+  "snippet": "Amid reports that the Canon RF 600mm f/11 IS STM and RF 800mm f/11 IS STM super-telephoto lenses have been discontinued, Canon U.S.A. says the lenses remain active products. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/canons-rf-600mm-f-11-and-800mm-f-11-lenses-arent-discontinued-in-the-us/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/canon-rf-600-800-header.jpg",
+  "date": "2026-12-21T18:53:07.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/gear/sony-withdrawn-its-offer-buy-tamron-nikkei-reports-906115?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Sony Has Withdrawn Its Offer to Buy Tamron, Nikkei Reports",
+  "snippet": "Sony has pulled its proposal to make Tamron a wholly owned subsidiary of Sony Group, Nikkei reported on Dec. 21, nearly five months after the lens maker confirmed it was weighing the offer. Asked by Nikkei, Sony said it had nothing to comment on, and Tamron said it couldn't comment yet. [ Read More ]",
+  "link": "https://fstoppers.com/gear/sony-withdrawn-its-offer-buy-tamron-nikkei-reports-906115?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/tamron-28-75-g2-sony-e-lead.jpg.webp?itok=otsyrDsT",
+  "date": "2026-12-21T18:38:58.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/news/drone-hit-chainsmokers-drew-taggart-mid-song-and-festival-says-it-wasnt-906114?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "A Drone Hit the Chainsmokers' Drew Taggart Mid-Song, and the Festival Says It Wasn't Authorized",
+  "snippet": "A small drone hit Drew Taggart of the Chainsmokers on the back of the head during the duo's set at the Indian Sneaker Festival in Gurugram, India, on Saturday, Dec. 19. The festival has apologized, calling the drone unauthorized and saying that \"the drone and its pilot have been confiscated, and an investigation is underway.\" [ Read More ]",
+  "link": "https://fstoppers.com/news/drone-hit-chainsmokers-drew-taggart-mid-song-and-festival-says-it-wasnt-906114?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/chainsmokers-techcrunch-2024-lead.jpg.webp?itok=ZPl5m3za",
+  "date": "2026-12-21T18:26:42.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/saint-laurent-is-charging-1000-for-suede-wrapped-vintage-polaroid-sx-70-cameras/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Saint Laurent Is Charging $1,000 for Suede-Wrapped Vintage Polaroid SX-70 Cameras",
+  "snippet": "French fashion house Yves Saint Laurent has launched fancy, expensive suede-covered versions of the legendary Polaroid SX-70 folding instant film camera. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/saint-laurent-is-charging-1000-for-suede-wrapped-vintage-polaroid-sx-70-cameras/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/polaroid-saint-laurent-featured.jpg",
+  "date": "2026-12-21T18:00:22.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Sony Withdraws Proposal to Acquire Tamron: Report",
+  "snippet": "It appears that Sony is no longer interested in acquiring major lens maker Tamron. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/sony-tamron-deal-off-header.jpg",
+  "date": "2026-12-21T17:23:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/commercial/prop-trap-why-most-jewelry-styling-undermines-piece-and-how-style-smarter-905986?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "The Prop Trap: Why Most Jewelry Styling Undermines the Piece — and How to Style Smarter",
+  "snippet": "Almost every advertising photographer in their line of work gets to know a thing or two about styling. Of course, there are a lot of e-commerce images, and we all get to shoot them too from time to time, but today I would like to share some thoughts about the prop we use and how it can change the perception of the hero. It is safe to say that every detail in the image matters. A photographer can t",
+  "link": "https://fstoppers.com/commercial/prop-trap-why-most-jewelry-styling-undermines-piece-and-how-style-smarter-905986?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/u_3_1_1.jpg.webp?itok=o_VhQZWO",
+  "date": "2026-12-21T17:03:01.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/brightin-stars-satin-gold-filter-promises-warm-and-fuzzy-photos/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Brightin Star’s Satin Gold Filter Promises Warm and Fuzzy Photos",
+  "snippet": "Brightin Star has introduced a new 1/4 Satin Gold Diffusion Filter designed to soften highlights, lower contrast, and add subtle golden warmth to photos and video. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/brightin-stars-satin-gold-filter-promises-warm-and-fuzzy-photos/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Brightin-Star-Gold-Filter-PetaPixel-Cover.jpg",
+  "date": "2026-12-21T16:30:18.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/excire-foto-2027-adds-video-indexing-and-search-for-hybrid-creators/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Excire Foto 2027 Adds Video Indexing and Search for Hybrid Creators",
+  "snippet": "Excire Foto 2027, a photo management tool for macOS and Windows that launched earlier this year, has received a major boost thanks to new video indexing and search tools. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/excire-foto-2027-adds-video-indexing-and-search-for-hybrid-creators/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/excire-foto-2027-video-update-featured.jpg",
+  "date": "2026-12-21T16:29:10.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/education/why-seascape-shutter-speeds-between-18-and-14-second-keep-waters-texture-906080?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Why Seascape Shutter Speeds Between 1/8 and 1/4 Second Keep the Water's Texture",
+  "snippet": "Seascapes force a constant trade between light and water, and the two rarely peak at the same moment. Every choice you make on the coast, from where you stand to how long the shutter stays open, decides whether the ocean reads as raw power or soft texture. [ Read More ]",
+  "link": "https://fstoppers.com/education/why-seascape-shutter-speeds-between-18-and-14-second-keep-waters-texture-906080?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_71.jpg.webp?itok=QTCrqWSh",
+  "date": "2026-12-21T16:03:01.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/chainsmokers-singer-hit-in-the-head-by-unauthorized-drone-during-concert/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Chainsmokers Singer Hit in the Head by ‘Unauthorized’ Drone During Concert",
+  "snippet": "The Chainsmokers singer Andrew \"Drew\" Taggart was hit on the head after an unauthorized drone flew onto the stage during a concert this weekend. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/chainsmokers-singer-hit-in-the-head-by-unauthorized-drone-during-concert/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/chainsmokers-drone.jpg",
+  "date": "2026-12-21T15:56:42.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/21/camera-traps-capture-first-known-white-giant-panda-to-survive-into-adulthood/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Camera Traps Capture First Known White Giant Panda to Survive Into Adulthood",
+  "snippet": "Camera traps have revealed that a rare white giant panda has survived into adulthood, making it the first of its kind ever recorded to do so. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/21/camera-traps-capture-first-known-white-giant-panda-to-survive-into-adulthood/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/rare-panda-feature.jpg",
+  "date": "2026-12-21T15:06:47.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/film/3-things-probably-didnt-know-your-ago-film-processor-could-906095?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "3 Things You Probably Didn't Know Your AGO Film Processor Could Do",
+  "snippet": "Most AGO Film Processor owners charge it up, tweak a setting or two, then do nothing else. But the AGO from Vintage Visual has a few other hidden tricks up its sleeve. [ Read More ]",
+  "link": "https://fstoppers.com/film/3-things-probably-didnt-know-your-ago-film-processor-could-906095?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/ago-3-things-cover-1.jpg.webp?itok=8jdXNpBw",
+  "date": "2026-12-21T15:03:01.000Z",
+  "bg": ""
+ },
+ {
   "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
@@ -11,135 +286,14 @@
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/company-news/nuran-wireless-launches-warrant-exchange-to-cut-dilution-93CH-5098492",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "NuRAN Wireless launches warrant exchange to cut dilution",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/nuran-wireless-launches-warrant-exchange-to-cut-dilution-93CH-5098492",
-  "image": "https://content-media.investing.com/news/LYNXMPEM4J18N_1200_L.jpg",
-  "date": "2026-12-21T14:44:34.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/karman-space--defense-secures-950m-in-longterm-agreements-93CH-5098490",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Karman Space & Defense secures $950M in long-term agreements",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/karman-space--defense-secures-950m-in-longterm-agreements-93CH-5098490",
-  "image": "https://content-media.investing.com/news/LYNXMPEM502AK_1200_L.jpg",
-  "date": "2026-12-21T14:44:33.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/imax-posts-88m-weekend-on-dune-part-three-avengers-openings-93CH-5098488",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "IMAX posts $88M weekend on Dune: Part Three, Avengers openings",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/imax-posts-88m-weekend-on-dune-part-three-avengers-openings-93CH-5098488",
-  "image": "https://content-media.investing.com/news/LYNXMPEM1B112_1200_L.jpg",
-  "date": "2026-12-21T14:44:30.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/sol-strategies-sells-70000-sol-closes-atm-to-repay-debt-93CH-5098489",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "SOL Strategies sells 70,000 SOL, closes ATM to repay debt",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/sol-strategies-sells-70000-sol-closes-atm-to-repay-debt-93CH-5098489",
-  "image": "https://content-media.investing.com/news/LYNXMPEM3D0VW_1200_L.jpg",
-  "date": "2026-12-21T14:44:30.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/faraday-future-unit-gets-nasdaq-notice-plans-ces-2027-launches-93CH-5098487",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Faraday Future unit gets Nasdaq notice, plans CES 2027 launches",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/faraday-future-unit-gets-nasdaq-notice-plans-ces-2027-launches-93CH-5098487",
-  "image": "https://content-media.investing.com/news/LYNXMPEM350U8_1200_L.jpg",
-  "date": "2026-12-21T14:44:29.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/jaguar-health-closes-2m-private-placement-at-premium-price-93CH-5098486",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Jaguar Health closes $2M private placement at premium price",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/jaguar-health-closes-2m-private-placement-at-premium-price-93CH-5098486",
-  "image": "https://content-media.investing.com/news/LYNXMPEM1H1CM_1200_L.jpg",
-  "date": "2026-12-21T14:44:28.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/bahia-metals-closes-c127m-private-placement-with-brazilian-firm-93CH-5098485",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Bahia Metals closes C$1.27M private placement with Brazilian firm",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/bahia-metals-closes-c127m-private-placement-with-brazilian-firm-93CH-5098485",
-  "image": "https://content-media.investing.com/news/LYNXMPEM3J15O_1200_L.jpg",
-  "date": "2026-12-21T14:44:27.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/gladstone-investment-sells-mason-west-to-stonebridge-partners-93CH-5098482",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Gladstone Investment sells Mason West to Stonebridge Partners",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/gladstone-investment-sells-mason-west-to-stonebridge-partners-93CH-5098482",
-  "image": "https://content-media.investing.com/news/LYNXMPEM3F142_1200_L.jpg",
-  "date": "2026-12-21T14:44:25.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "China threatens measures against US laws to restrict AI chip exports",
-  "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-  "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-  "date": "2026-12-21T14:30:59.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/21/photographer-sebastian-dsouza-whose-images-helped-convict-2008-mumbai-terrorist-dies/",
+  "id": "https://fstoppers.com/education/lightrooms-vertical-slider-can-make-mountains-your-landscapes-bigger-906079?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Photographer Sebastian D’Souza Whose Images Helped Convict 2008 Mumbai Terrorist Dies",
-  "snippet": "Sebastian D’Souza, the photojournalist whose images helped identify the gunman behind the 2008 Mumbai terror attacks in India, has died. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/21/photographer-sebastian-dsouza-whose-images-helped-convict-2008-mumbai-terrorist-dies/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/sebastian-dsouza.jpg",
-  "date": "2026-12-21T14:20:27.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Adobe Camera Raw 19.1 Arrives With Analog Film Conversion and Simulated Lighting Masks",
-  "snippet": "Adobe has released Camera Raw (ACR) 19.1, adding tools for converting scanned film negatives, shaping light with new masking options, and reducing reflections in eyeglasses. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Adobe-Update-Dec-21-PetaPixel-Cover.jpg",
-  "date": "2026-12-21T13:58:37.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Fujifilm Teams Up With BTS on a Special-Edition instax Square 2 Camera",
-  "snippet": "Fujifilm has announced a special-edition instax Square 2 instant camera created in collaboration with South Korean pop superstars BTS. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/bts-instax-sq2-featured.jpg",
-  "date": "2026-12-21T13:49:29.000Z",
+  "source": "Fstoppers",
+  "title": "Lightroom's Vertical Slider Can Make the Mountains in Your Landscapes Bigger",
+  "snippet": "You've probably framed a waterfall with a wide angle lens and found that the peaks behind it, which looked enormous in person, shrank to a thin strip along the horizon. Lightroom has a fix for that tucked into a panel most people only open when shooting buildings, and it can change how a landscape reads before you touch a single color. [ Read More ]",
+  "link": "https://fstoppers.com/education/lightrooms-vertical-slider-can-make-mountains-your-landscapes-bigger-906079?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_70.jpg.webp?itok=FLH18khi",
+  "date": "2026-12-21T14:03:02.000Z",
   "bg": ""
  },
  {
@@ -151,61 +305,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
   "image": "",
   "date": "2026-12-21T13:45:56.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/21/mrbeast-set-a-world-record-for-most-cameras-filming-simultaneously-and-needed-adobes-help-to-edit-the-footage/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "MrBeast Set a World Record For Most Cameras Filming Simultaneously and Needed Adobe’s Help to Edit the Footage",
-  "snippet": "MrBeast says he needed Adobe's help with multicam editing on Premiere Pro after he broke the record for filming with the most cameras simultaneously for his reality TV show, Beast Games. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/21/mrbeast-set-a-world-record-for-most-cameras-filming-simultaneously-and-needed-adobes-help-to-edit-the-footage/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/MrBeast.jpg",
-  "date": "2026-12-21T13:41:07.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/21/how-einsteins-incredible-universe-brings-astrophotography-to-imax/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "How ‘Einstein’s Incredible Universe’ Brings Astrophotography to IMAX",
-  "snippet": "Space has captivated humans for generations, thanks in large part to its immense, often inconceivable scale. Now space is coming to IMAX with the new film Einstein's Incredible Universe. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/21/how-einsteins-incredible-universe-brings-astrophotography-to-imax/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/einsteins-universe-doc-4.jpg",
-  "date": "2026-12-21T12:54:34.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "PRINT Awards Celebrates Great Design",
-  "snippet": "Take inspiration from past PRINT Awards winners whose original thinking, exceptional craftsmanship, and creative execution set their work apart. Could your project be next? The post PRINT Awards Celebrates Great Design appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/260910_TOOL_ROLL_Front-1500.jpg?resize=1000%2C689&quality=89&ssl=1",
-  "date": "2026-12-21T12:30:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/21/researchers-measure-how-people-react-to-different-war-photographs/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Researchers Measure How People React to Different War Photographs",
-  "snippet": "War photography is one of the most powerful forms of visual journalism, but not all images of conflict affect viewers in the same way. A new study has investigated which types of war photographs provoke the strongest emotional and physiological responses. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/21/researchers-measure-how-people-react-to-different-war-photographs/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Ukraine-War-Damage.jpg",
-  "date": "2026-12-21T12:07:50.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside",
-  "snippet": "Preserving an American icon. The post The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
-  "date": "2026-12-21T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -286,39 +385,6 @@
   "bg": ""
  },
  {
-  "id": "https://fstoppers.com/astrophotography/haunting-photos-start-less-light-eerie-power-restraint-905761?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Haunting Photos Start With Less Light: The Eerie Power of Restraint",
-  "snippet": "While we often light to show everything, the photos that stop people in their tracks often do the opposite. They give enough for you to see the subject. Then they leave the rest to your imagination. It's the power of restraint. It's the magic of mystery. Sometimes, less really is more. While the example here uses light painting in a night photo, you can apply this sort of lighting to many differen",
-  "link": "https://fstoppers.com/astrophotography/haunting-photos-start-less-light-eerie-power-restraint-905761?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/0995_kenlee_261014_5mf63iso800_arizona_jerome_gold_king_mine_car-between_two_buildings_header.jpg.webp?itok=o4IQEgYA",
-  "date": "2026-12-20T17:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/education/4-studio-portrait-looks-one-session-and-two-strobes-906066?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "4 Studio Portrait Looks From One Session and Two Strobes",
-  "snippet": "Big, soft light is the quickest route to clean studio portraits, though it burns through strobe power and needs room to bounce. Hard, shaped light pulls in the other direction, and knowing when to switch between them decides how many looks you can get out of a small two-light kit. [ Read More ]",
-  "link": "https://fstoppers.com/education/4-studio-portrait-looks-one-session-and-two-strobes-906066?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_67.jpg.webp?itok=nBkgKvho",
-  "date": "2026-12-20T16:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Building a Six-Camera 3D Christmas Photo Booth for Dogs",
-  "snippet": "Six cameras, nine dogs, and a little digital snow: that's how GravityB 3D Studio in Calgary brought a Christmas dog photo booth into three dimensions. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/eric-pare-christmas-dogs-header.jpg",
-  "date": "2026-12-20T16:00:29.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
   "topic": "money",
   "source": "The Economist",
@@ -327,72 +393,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
   "image": "",
   "date": "2026-12-20T15:56:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Hasselblad In 2026: Quality Without Quantity",
-  "snippet": "This will be a relatively quick recap, as Hasselblad released only one new lens in 2026. On the bright side, it is a standout. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/hasselblad-recap-2026-featured-1600x840.jpg",
-  "date": "2026-12-20T15:30:39.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/education/why-30-year-photoshop-user-lining-alternatives-adobe-906065?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Why a 30-Year Photoshop User Is Lining Up Alternatives to Adobe",
-  "snippet": "Photoshop has spent its last few release cycles absorbing one generative AI feature after another, and longtime users are starting to ask what the software gave up to make room for them. If you edit client work on a deadline, a program that stutters, crashes, or shifts colors costs you time and money no matter how impressive its newest tools look. [ Read More ]",
-  "link": "https://fstoppers.com/education/why-30-year-photoshop-user-lining-alternatives-adobe-906065?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_66.jpg.webp?itok=A3SGp0uM",
-  "date": "2026-12-20T14:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/gear/why-canon-rf-100-300mm-f28-spent-most-its-time-140-420mm-f4-906064?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Why the Canon RF 100-300mm f/2.8 Spent Most of Its Time as a 140-420mm f/4",
-  "snippet": "Canon's RF 100-300mm f/2.8 L IS USM is a zoom with a constant f/2.8 aperture all the way to 300mm, light enough to handhold and, at $10,599, expensive enough to make you hesitate. If you shoot wildlife, sports, or the occasional eclipse, choosing between it and a cheaper variable-aperture zoom decides how well you handle low light and how much glass ends up in your bag. [ Read More ]",
-  "link": "https://fstoppers.com/gear/why-canon-rf-100-300mm-f28-spent-most-its-time-140-420mm-f4-906064?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_65.jpg.webp?itok=sLT99BOc",
-  "date": "2026-12-20T12:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/education/7-shutter-speeds-start-walking-subjects-long-exposures-906063?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "7 Shutter Speeds to Start With, From Walking Subjects to Long Exposures",
-  "snippet": "Shutter speed decides whether a moving subject becomes a crisp frame or a smear, and it's the setting most likely to slip away from you when the light changes fast. Set it carelessly and you lose the moment, but set it slow on purpose and the movement itself can carry the picture. [ Read More ]",
-  "link": "https://fstoppers.com/education/7-shutter-speeds-start-walking-subjects-long-exposures-906063?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_64.jpg.webp?itok=3d7Kooq1",
-  "date": "2026-12-20T10:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/apps/little-something-your-christmas-stocking-906076?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "A Little Something for Your Christmas Stocking",
-  "snippet": "Some years ago, I found a cute, inexpensive Mac utility called lo-rain that put some raindrops over your desktop. It was clever, didn’t bog down my Mac, and added a little fun to my hours stuck at my screen. The developers are in Brazil and have produced a small line of clever and useful apps. [ Read More ]",
-  "link": "https://fstoppers.com/apps/little-something-your-christmas-stocking-906076?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/hero-2.jpg.webp?itok=qVpLfPen",
-  "date": "2026-12-20T04:33:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "I asked an AI bot to make my phone calls. Here's what happened",
-  "snippet": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-  "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-  "date": "2026-12-20T00:40:33.000Z",
   "bg": ""
  },
  {
@@ -440,17 +440,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Not Nothing to Speak Of",
-  "snippet": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-17-at-2.46.28-PM.png?resize=1000%2C495&quality=80&ssl=1",
-  "date": "2026-12-18T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -462,17 +451,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "Who is the Future Adobe User?",
-  "snippet": "At Adobe MAX, Resh Sidhu and Deepa Subramaniam reflected on how AI is changing who gets to shape a creative project and what the future holds for the next adobe user. The post Who is the Future Adobe User? appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Resh-Sidhu_Headshot.png?resize=682%2C1024&quality=80&ssl=1",
-  "date": "2026-12-17T16:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -481,28 +459,6 @@
   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
   "image": "",
   "date": "2026-12-17T14:30:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-  "topic": "money",
-  "source": "CNBC Markets",
-  "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-  "snippet": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-  "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-  "image": "",
-  "date": "2026-12-17T13:51:23.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: The Milton Glaser Show …",
-  "snippet": "Glaser's career had a huge influence on Eastern Europe. The post The Daily Heller: The Milton Glaser Show … appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/012.jpg?resize=1000%2C666&quality=89&ssl=1",
-  "date": "2026-12-17T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -528,17 +484,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-  "topic": "money",
-  "source": "CNBC Markets",
-  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-  "snippet": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-  "image": "",
-  "date": "2026-12-17T05:07:40.000Z",
-  "bg": ""
- },
- {
   "id": "https://digital-photography-school.com/16-christmas-photography-tips/",
   "topic": "photo",
   "source": "Digital Photography School",
@@ -561,17 +506,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Comics With and Without Malice Toward All",
-  "snippet": "Drew Friedman on his 'Misanthropic Funnies.' The post The Daily Heller: Comics With and Without Malice Toward All appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-7/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-15-at-6.14.15-PM.png?resize=488%2C595&quality=80&ssl=1",
-  "date": "2026-12-16T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
   "topic": "money",
   "source": "The Economist",
@@ -580,28 +514,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
   "image": "",
   "date": "2026-12-15T19:20:17.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: The Evil Genius of Caricature is a Law Unto Himself",
-  "snippet": "'Law and Disorder' is a tome for its times. The post The Daily Heller: The Evil Genius of Caricature is a Law Unto Himself appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-14-at-3.35.39-PM.png?resize=1000%2C484&quality=80&ssl=1",
-  "date": "2026-12-15T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "PRINT Book Club Recap: Seymour Chwast",
-  "snippet": "In the latest PRINT Book Club, Seymour Chwast, cofounder of Push Pin Studios, discussed how a shy kid from Coney Island transformed into a lifelong designer who is still publishing at 95 years old, after seven decades of creative work. The post PRINT Book Club Recap: Seymour Chwast appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast/",
-  "image": "",
-  "date": "2026-12-14T20:00:59.000Z",
   "bg": ""
  },
  {
