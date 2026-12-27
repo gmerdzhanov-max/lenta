@@ -1,5 +1,82 @@
 [
  {
+  "id": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+  "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+  "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+  "date": "2026-12-27T19:16:26.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+  "snippet": "",
+  "link": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+  "image": "https://content-media.investing.com/news/LYNXMPEM4L1MC_1200_L.jpg",
+  "date": "2026-12-27T18:40:28.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/analog-photographers-you-have-just-a-few-more-days-to-have-your-voice-heard/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Analog Photographers, You Have Just a Few More Days To Have Your Voice Heard",
+  "snippet": "FilmFocus and PetaPixel have teamed up to bring the annual film photography survey produced by Kimiyasu Morikawa to a global audience, and you have just a few more days to participate. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/analog-photographers-you-have-just-a-few-more-days-to-have-your-voice-heard/",
+  "image": "https://petapixel.com/assets/uploads/2026/11/Make-Your-Voice-Heard-in-the-First-Ever-Global-Film-Photography-Survey.jpg",
+  "date": "2026-12-27T18:00:13.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+  "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg",
+  "date": "2026-12-27T17:34:52.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Israel’s central bank governor to step down early in March after eight years",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06U_L.jpg",
+  "date": "2026-12-27T16:48:17.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
+  "snippet": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/photographer-amazon-lawsuit.jpg",
+  "date": "2026-12-27T16:47:31.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+  "image": "https://content-media.investing.com/news/LYNXMPEB4J0G2_M.jpg",
+  "date": "2026-12-27T16:35:15.000Z",
+  "bg": ""
+ },
+ {
   "id": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
   "topic": "money",
   "source": "Investing.com",
@@ -7,7 +84,106 @@
   "snippet": "",
   "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
   "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05P_L.jpg",
-  "date": "2026-12-27T13:00:42.000Z",
+  "date": "2026-12-27T16:30:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+  "image": "https://content-media.investing.com/news/LYNXMPEB0Q0L6_M.jpg",
+  "date": "2026-12-27T16:26:26.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Historic Paris BHV department store closes after 170 years",
+  "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+  "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+  "date": "2026-12-27T16:09:39.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
+  "snippet": "The Associated Press multimedia climate report from Miami, posted December 18, included video and 17 photos. Photojournalist Alie Skowronski wrote the text and shot the visuals on climate impacts to seabirds. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/skowronski-featured.jpg",
+  "date": "2026-12-27T16:00:03.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06B_L.jpg",
+  "date": "2026-12-27T15:42:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "This Custom, Limited Edition Rehoused Leica Lens Looks Amazing",
+  "snippet": "ATUMI Design and Japan Camera Hunter (JCH) have teamed up on a limited-edition titanium version of Leica's Summicron-M 35mm f/2 ASPH, pairing a revived classic barrel design with custom materials and detailing. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/ATUMI-×-JCH-Heritage-Edition-PetaPixel-Cover.jpg",
+  "date": "2026-12-27T15:30:23.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
+  "snippet": "Pope Leo has renewed his warnings about the risks posed by artificial intelligence during his traditional Christmas Day address at the Vatican. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Pope-Leo-Christmas-Message.jpg",
+  "date": "2026-12-27T14:50:29.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ084_L.jpg",
+  "date": "2026-12-27T14:30:54.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/photographer-henry-diltz-reveals-how-the-doors-snuck-into-a-hotel-to-shoot-iconic-album-cover/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Photographer Henry Diltz Reveals How The Doors Snuck Into a Hotel to Shoot Iconic Album Cover",
+  "snippet": "Legendary photographer Henry Diltz has revealed how he captured the iconic cover image for The Doors’ 1970 album Morrison Hotel in just five minutes, using one roll of film. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/photographer-henry-diltz-reveals-how-the-doors-snuck-into-a-hotel-to-shoot-iconic-album-cover/",
+  "image": "https://petapixel.com/assets/uploads/2026/12/the-doors-morrison-hotel-henry.jpg",
+  "date": "2026-12-27T14:00:27.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
+  "topic": "photo",
+  "source": "PetaPixel",
+  "title": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
+  "snippet": "Netflix has quietly removed a widely criticized AI-generated scene from David Fincher's new movie The Further Mis-Adventures of Cliff Booth, a sequel to Quentin Tarantino's 2019 film Once Upon a Time in Hollywood. [ Read More ]",
+  "link": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
+  "image": "https://petapixel.com/assets/uploads/2026/11/david-fincher-movie.jpg",
+  "date": "2026-12-27T13:31:01.000Z",
   "bg": ""
  },
  {
@@ -22,80 +198,25 @@
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEHB70FT_L.jpg",
-  "date": "2026-12-27T12:45:04.000Z",
+  "id": "https://fstoppers.com/education/why-frost-makes-stalking-fallow-deer-so-hard-906190?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Why Frost Makes Stalking Fallow Deer So Hard",
+  "snippet": "Frost makes a winter forest beautiful to photograph, but every step on frozen leaves also announces you to the animals you came to find. Under the trees, the light is often too weak for the shutter speeds that moving wildlife needs. [ Read More ]",
+  "link": "https://fstoppers.com/education/why-frost-makes-stalking-fallow-deer-so-hard-906190?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_93.jpg.webp?itok=Pz5hY_lq",
+  "date": "2026-12-27T10:03:02.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+  "id": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
   "topic": "money",
-  "source": "Investing.com",
-  "title": "Iran prioritises military spending as war squeezes finances",
-  "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05W_L.jpg",
-  "date": "2026-12-27T11:55:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "China completes US trade barrier probes, holds back findings",
-  "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05G_L.jpg",
-  "date": "2026-12-27T11:54:26.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
-  "snippet": "",
-  "link": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
-  "date": "2026-12-27T11:09:44.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/investment-ideas/investingpro-called-kards-47-fall-while-wall-street-said-buy-93CH-5104189",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "InvestingPro called KARD’s 47% fall while Wall Street said buy",
-  "snippet": "",
-  "link": "https://www.investing.com/news/investment-ideas/investingpro-called-kards-47-fall-while-wall-street-said-buy-93CH-5104189",
-  "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-  "date": "2026-12-27T11:02:26.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
-  "snippet": "",
-  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-  "image": "https://content-media.investing.com/news/LYNXMPED09124_M.jpg",
-  "date": "2026-12-27T10:39:20.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
-  "snippet": "",
-  "link": "https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
-  "image": "https://content-media.investing.com/news/1200_4_800x533_L_1783516411.jpg",
-  "date": "2026-12-27T10:34:43.000Z",
+  "source": "BBC Business",
+  "title": "Record rush to court before no-fault evictions ended",
+  "snippet": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+  "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+  "date": "2026-12-27T08:03:38.000Z",
   "bg": ""
  },
  {
@@ -132,17 +253,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/26/from-snow-leopards-to-whales-the-wildlife-conservation-societys-12-favorite-photos-of-2026/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "From Snow Leopards to Whales: The Wildlife Conservation Society’s 12 Favorite Photos of 2026",
-  "snippet": "The Wildlife Conservation Society (WCS) has shared its 12 favorite stories and photos from 2026, each showcasing what happens when science and passion for conservation come together. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/26/from-snow-leopards-to-whales-the-wildlife-conservation-societys-12-favorite-photos-of-2026/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/wcs-12-2026-featured.jpg",
-  "date": "2026-12-26T17:00:24.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/gear/why-1973-canon-fd-50mm-f14-ssc-still-worth-adapting-906169?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -151,17 +261,6 @@
   "link": "https://fstoppers.com/gear/why-1973-canon-fd-50mm-f14-ssc-still-worth-adapting-906169?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_92.jpg.webp?itok=P5lK2PFn",
   "date": "2026-12-26T16:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/26/asus-proart-px13-gopro-edition-review-you-dont-need-a-gopro-to-want-this-2-in-1-laptop/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Asus ProArt PX13 GoPro Edition Review: You Don’t Need a GoPro to Want This 2-in-1 Laptop",
-  "snippet": "Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this case. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/26/asus-proart-px13-gopro-edition-review-you-dont-need-a-gopro-to-want-this-2-in-1-laptop/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Asus-ProArt-PX13-GoPro-hero-1600x840.jpg",
-  "date": "2026-12-26T15:00:30.000Z",
   "bg": ""
  },
  {
@@ -176,28 +275,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Photographer Captures the Tensions and Contradictions of Human Relationships",
-  "snippet": "A photographer’s images capture the complexities of human relationships, examining the tension between our desire for closeness and our need for individuality. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/feature-archipeligo-.jpg",
-  "date": "2026-12-26T14:00:34.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Photography Deals Are the Gift That Keeps Giving",
-  "snippet": "Christmas may be over, but if you have holiday money left—or didn't quite get the camera gear you were hoping for—B&H has plenty of discounts worth putting toward a gift for yourself. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-24-2026-PetaPixel-Cover-2.jpg",
-  "date": "2026-12-26T13:30:40.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/education/3-basics-behind-clean-traffic-trail-photos-blue-hour-906165?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -206,17 +283,6 @@
   "link": "https://fstoppers.com/education/3-basics-behind-clean-traffic-trail-photos-blue-hour-906165?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_89.jpg.webp?itok=A7RCucJN",
   "date": "2026-12-26T12:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
-  "snippet": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the \"Snowflake Man.\" [ Read More ]",
-  "link": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
-  "date": "2026-12-26T12:00:18.000Z",
   "bg": ""
  },
  {
@@ -242,17 +308,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/25/leica-celebrates-christmas-by-showing-off-some-of-its-rarest-cameras/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
-  "snippet": "Just like it did last year, Leica has tapped its archives for a very special photography-themed advent calendar: 24 days, 24 different handpicked, ultra-rare items from Leica's illustrious archives. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/25/leica-celebrates-christmas-by-showing-off-some-of-its-rarest-cameras/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/leica-advent-calendar-2026-featured.jpg",
-  "date": "2026-12-25T18:30:52.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/education/how-i-light-food-working-restaurant-one-flash-906053?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -261,17 +316,6 @@
   "link": "https://fstoppers.com/education/how-i-light-food-working-restaurant-one-flash-906053?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/lorenzo-franco-one-light-restaurant-lead.jpg.webp?itok=909n7VFh",
   "date": "2026-12-25T17:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/education/why-sunset-edit-starts-two-raw-files-instead-one-906152?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Why This Sunset Edit Starts With Two Raw Files Instead of One",
-  "snippet": "A sunset frame often has the sky you want and none of the artificial lights, because lamps, windows, and beacons tend to come on after the best color has started to fade. Blending two frames shot from the same spot lets you keep both, and the Photoshop side of the job is shorter than you might expect. [ Read More ]",
-  "link": "https://fstoppers.com/education/why-sunset-edit-starts-two-raw-files-instead-one-906152?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_87.jpg.webp?itok=tbQCw3EZ",
-  "date": "2026-12-25T16:03:02.000Z",
   "bg": ""
  },
  {
@@ -286,28 +330,6 @@
   "bg": ""
  },
  {
-  "id": "https://petapixel.com/2026/12/25/this-19th-century-inventor-used-photography-to-create-a-precursor-to-3d-printing/",
-  "topic": "photo",
-  "source": "PetaPixel",
-  "title": "This 19th-Century Inventor Used Photography To Create a Precursor To 3D Printing",
-  "snippet": "An exhibition explores an early attempt to use photography to create three-dimensional portraits, offering a glimpse into an unusual chapter of photographic history. [ Read More ]",
-  "link": "https://petapixel.com/2026/12/25/this-19th-century-inventor-used-photography-to-create-a-precursor-to-3d-printing/",
-  "image": "https://petapixel.com/assets/uploads/2026/12/photosclupture2.jpg",
-  "date": "2026-12-25T14:00:14.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition)",
-  "snippet": "Surviving techno amnesia. The post The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition) appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/06/Losing-all-computer-tool-competency-11-2.jpg?resize=1000%2C611&quality=89&ssl=1",
-  "date": "2026-12-25T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
@@ -316,17 +338,6 @@
   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
   "date": "2026-12-24T19:16:27.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "Sale of Meta smart glasses banned in Netherlands",
-  "snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-  "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-  "date": "2026-12-24T16:40:54.000Z",
   "bg": ""
  },
  {
@@ -352,50 +363,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "US and China agree to extend trade truce by six months",
-  "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-  "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-  "date": "2026-12-24T14:25:11.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-a-gift-from-brad-holland/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: A Gift From Brad Holland",
-  "snippet": "Honoring an old friend. The post The Daily Heller: A Gift From Brad Holland appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-a-gift-from-brad-holland/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2025/12/0826355587.jpg?resize=740%2C993&quality=89&ssl=1",
-  "date": "2026-12-24T12:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-  "snippet": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-  "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
-  "date": "2026-12-24T03:20:17.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-a-clean-sweep/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: A Clean Sweep",
-  "snippet": "Indulge in a few design stocking stuffers. The post The Daily Heller: A Clean Sweep appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-a-clean-sweep/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/broom016.jpg?resize=492%2C810&quality=89&ssl=1",
-  "date": "2026-12-23T12:00:00.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -404,28 +371,6 @@
   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
   "image": "",
   "date": "2026-12-22T15:27:35.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/uncategorized/from-the-catskills-to-the-cosmos-and-back-again/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "From the Catskills to the Cosmos and Back Again",
-  "snippet": "Debbie Millman talks about bringing her NASA artwork to the slopes with GILSON Snow, the unexpected influence of childhood passions, and why a scratched-up snowboard might be the ultimate measure of good design. The post From the Catskills to the Cosmos and Back Again appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/uncategorized/from-the-catskills-to-the-cosmos-and-back-again/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Snowboard.jpeg?ssl=1",
-  "date": "2026-12-22T15:00:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-a-census-of-robots/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Announcing a Census of Robots",
-  "snippet": "\"A robot’s appearance is never neutral.\" The post The Daily Heller: Announcing a Census of Robots appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-a-census-of-robots/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-21-at-11.03.42-AM.png?resize=1000%2C469&quality=80&ssl=1",
-  "date": "2026-12-22T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -459,28 +404,6 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
   "image": "",
   "date": "2026-12-21T13:45:56.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "PRINT Awards Celebrates Great Design",
-  "snippet": "Take inspiration from past PRINT Awards winners whose original thinking, exceptional craftsmanship, and creative execution set their work apart. Could your project be next? The post PRINT Awards Celebrates Great Design appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/260910_TOOL_ROLL_Front-1500.jpg?resize=1000%2C689&quality=89&ssl=1",
-  "date": "2026-12-21T12:30:00.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside",
-  "snippet": "Preserving an American icon. The post The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
-  "date": "2026-12-21T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -536,17 +459,6 @@
   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
   "image": "",
   "date": "2026-12-18T17:11:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-  "topic": "brand",
-  "source": "Print Magazine",
-  "title": "The Daily Heller: Not Nothing to Speak Of",
-  "snippet": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
-  "link": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
-  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-17-at-2.46.28-PM.png?resize=1000%2C495&quality=80&ssl=1",
-  "date": "2026-12-18T12:00:00.000Z",
   "bg": ""
  },
  {
