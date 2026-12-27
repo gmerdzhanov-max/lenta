@@ -1,46 +1,101 @@
 [
  {
-  "id": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+  "id": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+  "title": "Israel kills Hezbollah military commander near Beirut",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-  "image": "https://content-media.investing.com/news/LYNXMPEBBS0BB_M.jpg",
-  "date": "2026-12-26T21:20:03.000Z",
+  "link": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+  "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
+  "date": "2026-12-27T05:28:25.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+  "id": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
   "topic": "money",
   "source": "Investing.com",
-  "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+  "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg",
-  "date": "2026-12-26T20:48:22.000Z",
+  "link": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEMB80TO_L.jpg",
+  "date": "2026-12-27T04:20:41.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+  "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Iraq puts security forces on highest alert after militia threat",
+  "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
   "snippet": "",
-  "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg",
-  "date": "2026-12-26T19:00:24.000Z",
+  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+  "image": "https://content-media.investing.com/news/LYNXMPED09124_M.jpg",
+  "date": "2026-12-27T03:42:15.000Z",
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
+  "id": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
   "topic": "money",
   "source": "Investing.com",
-  "title": "Canada’s Rogers Communications says cyber incident hit some internet, TV customers",
+  "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
   "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
-  "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
-  "date": "2026-12-26T18:53:05.000Z",
+  "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM1C17Y_L.jpg",
+  "date": "2026-12-27T03:09:24.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ00N_L.jpg",
+  "date": "2026-12-27T02:48:21.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ012_L.jpg",
+  "date": "2026-12-27T02:30:25.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ002_L.jpg",
+  "date": "2026-12-27T00:42:15.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "SK Hynix begins mass production of next-generation HBM4E chips",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+  "image": "https://content-media.investing.com/news/moved_LYNXNPEMA21PI_L.jpg",
+  "date": "2026-12-27T00:25:33.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/news/why-nasas-webb-photographer-gave-bolts-much-attention-gold-mirrors-906206?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Why NASA's Webb Photographer Gave Bolts as Much Attention as Gold Mirrors",
+  "snippet": "The James Webb Space Telescope lifted off from French Guiana on Christmas morning five years ago, and for the 12 years before that, NASA photographer Chris Gunn followed it from clean room to clean room. His pictures had two jobs: to give engineers a record that the telescope was built right, and to show the public a machine few people would ever see in person. [ Read More ]",
+  "link": "https://fstoppers.com/news/why-nasas-webb-photographer-gave-bolts-much-attention-gold-mirrors-906206?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/webb-chris-gunn-self-portrait-lead.jpg.webp?itok=VT62dBgp",
+  "date": "2026-12-26T21:33:55.000Z",
   "bg": ""
  },
  {
@@ -52,17 +107,6 @@
   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
   "date": "2026-12-26T18:08:04.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
-  "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0A2_L.jpg",
-  "date": "2026-12-26T17:30:23.000Z",
   "bg": ""
  },
  {
@@ -88,17 +132,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
-  "snippet": "",
-  "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
-  "image": "https://content-media.investing.com/news/LYNXMPED9C1EL_M.jpg",
-  "date": "2026-12-26T16:04:27.000Z",
-  "bg": ""
- },
- {
   "id": "https://fstoppers.com/gear/why-1973-canon-fd-50mm-f14-ssc-still-worth-adapting-906169?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "topic": "photo",
   "source": "Fstoppers",
@@ -107,28 +140,6 @@
   "link": "https://fstoppers.com/gear/why-1973-canon-fd-50mm-f14-ssc-still-worth-adapting-906169?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_92.jpg.webp?itok=P5lK2PFn",
   "date": "2026-12-26T16:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Is Wall Street too bullish for 2027?",
-  "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
-  "image": "https://content-media.investing.com/news/LYNXMPEM501QW_1200_L.jpg",
-  "date": "2026-12-26T15:51:21.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-  "image": "https://content-media.investing.com/news/LYNXNPEE9L14S_M.jpg",
-  "date": "2026-12-26T15:46:22.000Z",
   "bg": ""
  },
  {
@@ -250,17 +261,6 @@
   "link": "https://fstoppers.com/education/why-sunset-edit-starts-two-raw-files-instead-one-906152?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_87.jpg.webp?itok=tbQCw3EZ",
   "date": "2026-12-25T16:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/gear/nikon-z70-turns-400mm-f28-1176mm-f4-wildlife-906151?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "The Nikon Z70 Turns a 400mm f/2.8 Into a 1,176mm f/4 for Wildlife",
-  "snippet": "The Nikon Z70 puts 41 megapixels on a DX sensor, and that density changes what a long lens can do when the subject is small and far away. If you shoot birds, sports, or anything you can't walk closer to, it can add reach without the weight and cost of a longer lens. [ Read More ]",
-  "link": "https://fstoppers.com/gear/nikon-z70-turns-400mm-f28-1176mm-f4-wildlife-906151?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_86.jpg.webp?itok=50S61Ywg",
-  "date": "2026-12-25T14:03:01.000Z",
   "bg": ""
  },
  {
