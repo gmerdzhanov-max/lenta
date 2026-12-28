@@ -1,5 +1,126 @@
 [
  {
+  "id": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ012_L.jpg",
+  "date": "2026-12-28T00:42:18.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Coinbase says hackers exploited bug to steal corporate cash",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg",
+  "date": "2026-12-28T00:37:13.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ002_L.jpg",
+  "date": "2026-12-28T00:36:38.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ02M_L.jpg",
+  "date": "2026-12-28T00:36:25.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Japan factory output, retail sales miss forecasts in Nov",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223",
+  "image": "https://content-media.investing.com/news/moved_LYNXMPEM4K000_L.jpg",
+  "date": "2026-12-28T00:27:01.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR005_L.jpg",
+  "date": "2026-12-28T00:18:20.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+  "snippet": "",
+  "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
+  "image": "https://content-media.investing.com/news/YesBank_800x533_L_1598543794.jpg",
+  "date": "2026-12-28T00:18:16.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
+  "topic": "money",
+  "source": "Investing.com",
+  "title": "Japan November factory output edges up 0.2% month-on-month",
+  "snippet": "",
+  "link": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
+  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR001_L.jpg",
+  "date": "2026-12-28T00:06:24.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+  "topic": "money",
+  "source": "BBC Business",
+  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "snippet": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+  "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+  "date": "2026-12-27T22:57:46.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/historical/x-ray-1885-van-gogh-revealed-hidden-portrait-man-who-almost-certainly-artist-905367?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "An X-Ray of an 1885 Van Gogh Revealed a Hidden Portrait of a Man Who Is Almost Certainly the Artist",
+  "snippet": "The image is gray-green and grainy, and the man in it wears a brimmed hat, a beard, and a neckerchief knotted loosely at his throat. It comes from an X-ray of \"Head of a Peasant Woman,\" a small study Vincent van Gogh painted in 1885, now in the Edinburgh holdings of the National Galleries of Scotland. On the back of that canvas, a second painting has spent more than 100 years glued beneath cardboa",
+  "link": "https://fstoppers.com/historical/x-ray-1885-van-gogh-revealed-hidden-portrait-man-who-almost-certainly-artist-905367?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/van-gogh-xray-hidden-self-portrait-lead.jpg.webp?itok=D_K5GEUD",
+  "date": "2026-12-27T22:03:01.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/news/viral-broncos-fumble-photo-isnt-ai-906231?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "That Viral Broncos Fumble Photo Isn't AI",
+  "snippet": "A newspaper photo from the Broncos' Christmas Day loss to the Bills appears to show Pat Bryant's knee touching the turf moments before the fumble that ended Denver's last drive, and within hours, people online were calling the image AI. The paper's staff answered by posting the photographer's frame-by-frame sequence, while the NFL says its review of the play found nothing that would overturn the c",
+  "link": "https://fstoppers.com/news/viral-broncos-fumble-photo-isnt-ai-906231?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/lead.jpg.webp?itok=aaERMyg_",
+  "date": "2026-12-27T21:09:04.000Z",
+  "bg": ""
+ },
+ {
   "id": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
@@ -8,17 +129,6 @@
   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
   "date": "2026-12-27T19:16:26.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
-  "snippet": "",
-  "link": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
-  "image": "https://content-media.investing.com/news/LYNXMPEM4L1MC_1200_L.jpg",
-  "date": "2026-12-27T18:40:28.000Z",
   "bg": ""
  },
  {
@@ -33,28 +143,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-  "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg",
-  "date": "2026-12-27T17:34:52.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Israel’s central bank governor to step down early in March after eight years",
-  "snippet": "",
-  "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06U_L.jpg",
-  "date": "2026-12-27T16:48:17.000Z",
-  "bg": ""
- },
- {
   "id": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
   "topic": "photo",
   "source": "PetaPixel",
@@ -63,39 +151,6 @@
   "link": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
   "image": "https://petapixel.com/assets/uploads/2026/12/photographer-amazon-lawsuit.jpg",
   "date": "2026-12-27T16:47:31.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-  "image": "https://content-media.investing.com/news/LYNXMPEB4J0G2_M.jpg",
-  "date": "2026-12-27T16:35:15.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-  "snippet": "",
-  "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05P_L.jpg",
-  "date": "2026-12-27T16:30:23.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
-  "image": "https://content-media.investing.com/news/LYNXMPEB0Q0L6_M.jpg",
-  "date": "2026-12-27T16:26:26.000Z",
   "bg": ""
  },
  {
@@ -121,17 +176,6 @@
   "bg": ""
  },
  {
-  "id": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06B_L.jpg",
-  "date": "2026-12-27T15:42:23.000Z",
-  "bg": ""
- },
- {
   "id": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
   "topic": "photo",
   "source": "PetaPixel",
@@ -151,17 +195,6 @@
   "link": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
   "image": "https://petapixel.com/assets/uploads/2026/12/Pope-Leo-Christmas-Message.jpg",
   "date": "2026-12-27T14:50:29.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-  "topic": "money",
-  "source": "Investing.com",
-  "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-  "snippet": "",
-  "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-  "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ084_L.jpg",
-  "date": "2026-12-27T14:30:54.000Z",
   "bg": ""
  },
  {
@@ -195,6 +228,17 @@
   "link": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
   "image": "https://petapixel.com/assets/uploads/2026/12/Nuclear-Explosion-From-Space.jpg",
   "date": "2026-12-27T12:57:19.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://fstoppers.com/landscapes/why-headlights-were-missing-piece-these-canyonlands-photos-906191?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "topic": "photo",
+  "source": "Fstoppers",
+  "title": "Why Headlights Were the Missing Piece in These Canyonlands Photos",
+  "snippet": "Canyonlands National Park is so big that a car on one of its cliffside roads can shrink to a speck you have to hunt for in the frame. Waiting for dusk and a pair of headlights gives that speck a bright point the eye finds right away. [ Read More ]",
+  "link": "https://fstoppers.com/landscapes/why-headlights-were-missing-piece-these-canyonlands-photos-906191?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_94.jpg.webp?itok=27lI2tm_",
+  "date": "2026-12-27T12:03:01.000Z",
   "bg": ""
  },
  {
@@ -275,17 +319,6 @@
   "bg": ""
  },
  {
-  "id": "https://fstoppers.com/education/3-basics-behind-clean-traffic-trail-photos-blue-hour-906165?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "3 Basics Behind Clean Traffic Trail Photos at Blue Hour",
-  "snippet": "Traffic trails turn a busy road into streaks of white headlights and red taillights, and they're one of the few long exposure subjects that still work on a gray evening with no sunset. The camera matters less than the timing, since the moment when the sky and the city lights match in brightness lasts only a few minutes. [ Read More ]",
-  "link": "https://fstoppers.com/education/3-basics-behind-clean-traffic-trail-photos-blue-hour-906165?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_89.jpg.webp?itok=A7RCucJN",
-  "date": "2026-12-26T12:03:01.000Z",
-  "bg": ""
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
   "topic": "money",
   "source": "BBC Business",
@@ -297,36 +330,14 @@
   "bg": ""
  },
  {
-  "id": "https://fstoppers.com/historical/paris-police-had-mona-lisa-thiefs-mugshot-and-fingerprints-file-he-stole-it-1911-905370?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "Paris Police Had the Mona Lisa Thief's Mugshot and Fingerprints on File Before He Stole It in 1911",
-  "snippet": "On Jan. 25, 1909, the Paris police photographed an Italian house painter twice, once facing the camera and once in profile, and mounted both prints on an identification card. Someone at the Prefecture wrote \"Perruggia\" across the profile, recorded the length of his head, right ear, left foot, and left forearm, and inked the five fingers of each hand onto the card, one hand on each side. In August ",
-  "link": "https://fstoppers.com/historical/paris-police-had-mona-lisa-thiefs-mugshot-and-fingerprints-file-he-stole-it-1911-905370?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/mona-lisa-peruggia-bertillon-card-lead.jpg.webp?itok=oyYpuEDK",
-  "date": "2026-12-25T22:03:02.000Z",
-  "bg": ""
- },
- {
-  "id": "https://fstoppers.com/education/how-i-light-food-working-restaurant-one-flash-906053?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "topic": "photo",
-  "source": "Fstoppers",
-  "title": "How I Light Food in a Working Restaurant With One Flash",
-  "snippet": "I'm Lorenzo Franco. I'm Italian, and I'm based in Miami. I shoot food and restaurants, and for me the first thing is that the food has to make you hungry. Of course, I want a nice picture, but when somebody sees it, I want them to think, \"Okay, I want to eat this.\" I travel every month, so I need to keep my equipment pretty simple. I have to bring everything with me, get into the restaurant, set u",
-  "link": "https://fstoppers.com/education/how-i-light-food-working-restaurant-one-flash-906053?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-  "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/lorenzo-franco-one-light-restaurant-lead.jpg.webp?itok=909n7VFh",
-  "date": "2026-12-25T17:03:01.000Z",
-  "bg": ""
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-  "topic": "money",
-  "source": "BBC Business",
-  "title": "China warns of global economic chaos over US chip law",
-  "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-  "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-  "date": "2026-12-25T14:01:20.000Z",
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition)",
+  "snippet": "Surviving techno amnesia. The post The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition) appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/06/Losing-all-computer-tool-competency-11-2.jpg?resize=1000%2C611&quality=89&ssl=1",
+  "date": "2026-12-25T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -363,6 +374,28 @@
   "bg": ""
  },
  {
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-a-gift-from-brad-holland/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: A Gift From Brad Holland",
+  "snippet": "Honoring an old friend. The post The Daily Heller: A Gift From Brad Holland appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-a-gift-from-brad-holland/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2025/12/0826355587.jpg?resize=740%2C993&quality=89&ssl=1",
+  "date": "2026-12-24T12:00:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-a-clean-sweep/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: A Clean Sweep",
+  "snippet": "Indulge in a few design stocking stuffers. The post The Daily Heller: A Clean Sweep appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-a-clean-sweep/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/broom016.jpg?resize=492%2C810&quality=89&ssl=1",
+  "date": "2026-12-23T12:00:00.000Z",
+  "bg": ""
+ },
+ {
   "id": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
   "topic": "money",
   "source": "CNBC Markets",
@@ -371,6 +404,28 @@
   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
   "image": "",
   "date": "2026-12-22T15:27:35.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/uncategorized/from-the-catskills-to-the-cosmos-and-back-again/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "From the Catskills to the Cosmos and Back Again",
+  "snippet": "Debbie Millman talks about bringing her NASA artwork to the slopes with GILSON Snow, the unexpected influence of childhood passions, and why a scratched-up snowboard might be the ultimate measure of good design. The post From the Catskills to the Cosmos and Back Again appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/uncategorized/from-the-catskills-to-the-cosmos-and-back-again/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Snowboard.jpeg?ssl=1",
+  "date": "2026-12-22T15:00:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-a-census-of-robots/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: Announcing a Census of Robots",
+  "snippet": "\"A robot’s appearance is never neutral.\" The post The Daily Heller: Announcing a Census of Robots appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-a-census-of-robots/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-21-at-11.03.42-AM.png?resize=1000%2C469&quality=80&ssl=1",
+  "date": "2026-12-22T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -404,6 +459,28 @@
   "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
   "image": "",
   "date": "2026-12-21T13:45:56.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "PRINT Awards Celebrates Great Design",
+  "snippet": "Take inspiration from past PRINT Awards winners whose original thinking, exceptional craftsmanship, and creative execution set their work apart. Could your project be next? The post PRINT Awards Celebrates Great Design appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/print-awards-3/print-awards-celebrates-great-design/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/260910_TOOL_ROLL_Front-1500.jpg?resize=1000%2C689&quality=89&ssl=1",
+  "date": "2026-12-21T12:30:00.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside",
+  "snippet": "Preserving an American icon. The post The Daily Heller: Documenting ‘Ebony’ and ‘Jet’ From the Inside appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
+  "date": "2026-12-21T12:00:00.000Z",
   "bg": ""
  },
  {
@@ -459,6 +536,17 @@
   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
   "image": "",
   "date": "2026-12-18T17:11:02.000Z",
+  "bg": ""
+ },
+ {
+  "id": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
+  "topic": "brand",
+  "source": "Print Magazine",
+  "title": "The Daily Heller: Not Nothing to Speak Of",
+  "snippet": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
+  "link": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of/",
+  "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-17-at-2.46.28-PM.png?resize=1000%2C495&quality=80&ssl=1",
+  "date": "2026-12-18T12:00:00.000Z",
   "bg": ""
  },
  {
